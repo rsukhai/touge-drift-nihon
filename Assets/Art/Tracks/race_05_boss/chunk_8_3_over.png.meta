@@ -1,0 +1,2032 @@
+fileFormatVersion: 2
+guid: 94f521e78c06d417ba91fb3647b9ce3a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5422634875533798374
+    second: chunk_8_3_over_0
+  - first:
+      213: 1391941687943052694
+    second: chunk_8_3_over_1
+  - first:
+      213: 6609474516827174184
+    second: chunk_8_3_over_2
+  - first:
+      213: -2323257244658917551
+    second: chunk_8_3_over_3
+  - first:
+      213: -4471435087410630256
+    second: chunk_8_3_over_4
+  - first:
+      213: 4010233013864820662
+    second: chunk_8_3_over_5
+  - first:
+      213: 2704417792192289057
+    second: chunk_8_3_over_6
+  - first:
+      213: -2626793704884150523
+    second: chunk_8_3_over_7
+  - first:
+      213: 4057736392532854115
+    second: chunk_8_3_over_8
+  - first:
+      213: 4067090122985086572
+    second: chunk_8_3_over_9
+  - first:
+      213: 2271742981865693256
+    second: chunk_8_3_over_10
+  - first:
+      213: -7459419506253364768
+    second: chunk_8_3_over_11
+  - first:
+      213: 2157525305524953689
+    second: chunk_8_3_over_12
+  - first:
+      213: -1507786023982636272
+    second: chunk_8_3_over_13
+  - first:
+      213: -5845814269458758762
+    second: chunk_8_3_over_14
+  - first:
+      213: 707786291232944371
+    second: chunk_8_3_over_15
+  - first:
+      213: 3552543070790304351
+    second: chunk_8_3_over_16
+  - first:
+      213: 5639956443788919163
+    second: chunk_8_3_over_17
+  - first:
+      213: -1457851917454066685
+    second: chunk_8_3_over_18
+  - first:
+      213: 2954200503017584969
+    second: chunk_8_3_over_19
+  - first:
+      213: -1330846471546762608
+    second: chunk_8_3_over_20
+  - first:
+      213: 1613241851691219956
+    second: chunk_8_3_over_21
+  - first:
+      213: -5952257125792055679
+    second: chunk_8_3_over_22
+  - first:
+      213: -1432002644080178556
+    second: chunk_8_3_over_23
+  - first:
+      213: 3379854187999528635
+    second: chunk_8_3_over_24
+  - first:
+      213: -558043424084152325
+    second: chunk_8_3_over_25
+  - first:
+      213: 1059566526416095583
+    second: chunk_8_3_over_26
+  - first:
+      213: -1601925263714562388
+    second: chunk_8_3_over_27
+  - first:
+      213: -2053088753176226178
+    second: chunk_8_3_over_28
+  - first:
+      213: -1407592776289812549
+    second: chunk_8_3_over_29
+  - first:
+      213: -8036626256463050019
+    second: chunk_8_3_over_30
+  - first:
+      213: -4206373350888899352
+    second: chunk_8_3_over_31
+  - first:
+      213: -6310265396075384443
+    second: chunk_8_3_over_32
+  - first:
+      213: -7241577419480434560
+    second: chunk_8_3_over_33
+  - first:
+      213: -6630317176885479450
+    second: chunk_8_3_over_34
+  - first:
+      213: 8157049884168789352
+    second: chunk_8_3_over_35
+  - first:
+      213: -737116100911492351
+    second: chunk_8_3_over_36
+  - first:
+      213: 600936929295520698
+    second: chunk_8_3_over_37
+  - first:
+      213: -6940731720363763744
+    second: chunk_8_3_over_38
+  - first:
+      213: 1216710064300980924
+    second: chunk_8_3_over_39
+  - first:
+      213: 7252275995409844937
+    second: chunk_8_3_over_40
+  - first:
+      213: -9213679678936812254
+    second: chunk_8_3_over_41
+  - first:
+      213: -645980638373894649
+    second: chunk_8_3_over_42
+  - first:
+      213: 741338721766518998
+    second: chunk_8_3_over_43
+  - first:
+      213: -7528766826262267030
+    second: chunk_8_3_over_44
+  - first:
+      213: -1593828868578118757
+    second: chunk_8_3_over_45
+  - first:
+      213: -2718811554657810905
+    second: chunk_8_3_over_46
+  - first:
+      213: -2344380645380302196
+    second: chunk_8_3_over_47
+  - first:
+      213: -5742615006679725170
+    second: chunk_8_3_over_48
+  - first:
+      213: -8012961523900873040
+    second: chunk_8_3_over_49
+  - first:
+      213: 4674198097459378048
+    second: chunk_8_3_over_50
+  - first:
+      213: 4058384969277214519
+    second: chunk_8_3_over_51
+  - first:
+      213: -4122829842200830894
+    second: chunk_8_3_over_52
+  - first:
+      213: -8984745660954423486
+    second: chunk_8_3_over_53
+  - first:
+      213: 8272977306814934816
+    second: chunk_8_3_over_54
+  - first:
+      213: -5409229339537139829
+    second: chunk_8_3_over_55
+  - first:
+      213: 7587060176054443696
+    second: chunk_8_3_over_56
+  - first:
+      213: -4538719054533210730
+    second: chunk_8_3_over_57
+  - first:
+      213: 2721857329723251139
+    second: chunk_8_3_over_58
+  - first:
+      213: 3188145266826728679
+    second: chunk_8_3_over_59
+  - first:
+      213: -2648617758902577143
+    second: chunk_8_3_over_60
+  - first:
+      213: -2564547351777597313
+    second: chunk_8_3_over_61
+  - first:
+      213: -2407274073220557968
+    second: chunk_8_3_over_62
+  - first:
+      213: -7504205026273362014
+    second: chunk_8_3_over_63
+  - first:
+      213: -6314443038182655562
+    second: chunk_8_3_over_64
+  - first:
+      213: 1255733122730683312
+    second: chunk_8_3_over_65
+  - first:
+      213: 7716549441497676569
+    second: chunk_8_3_over_66
+  - first:
+      213: 3202080382414897099
+    second: chunk_8_3_over_67
+  - first:
+      213: -1500481477556647581
+    second: chunk_8_3_over_68
+  - first:
+      213: -5805708324978161621
+    second: chunk_8_3_over_69
+  - first:
+      213: 5763310760614929963
+    second: chunk_8_3_over_70
+  - first:
+      213: -4183503139142596953
+    second: chunk_8_3_over_71
+  - first:
+      213: 7591314275179868127
+    second: chunk_8_3_over_72
+  - first:
+      213: -7020072089735731076
+    second: chunk_8_3_over_73
+  - first:
+      213: 3085687717029479383
+    second: chunk_8_3_over_74
+  - first:
+      213: 1777170177869048219
+    second: chunk_8_3_over_75
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 6
+  spritePivot: {x: 0, y: 0}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: chunk_8_3_over_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 479
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14d921af4eeeb4b0800000000000000
+      internalID: -5422634875533798374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_1
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 497
+        width: 43
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d37e1279b215310800000000000000
+      internalID: 1391941687943052694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_2
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 473
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 825fa77fd0299bb50800000000000000
+      internalID: 6609474516827174184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_3
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 467
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f904a58d122cfd0800000000000000
+      internalID: -2323257244658917551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_4
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 477
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 091fbaa8a7542f1c0800000000000000
+      internalID: -4471435087410630256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_5
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 490
+        width: 31
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bfe4f1dda537a730800000000000000
+      internalID: 4010233013864820662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_6
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 472
+        width: 29
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1291ed347a5088520800000000000000
+      internalID: 2704417792192289057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 447
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50fd522fa01cb8bd0800000000000000
+      internalID: -2626793704884150523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_8
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 458
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 365881d00c9ff4830800000000000000
+      internalID: 4057736392532854115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_9
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 433
+        width: 42
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e96022be4317830800000000000000
+      internalID: 4067090122985086572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_10
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 467
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 840671fa43ad68f10800000000000000
+      internalID: 2271742981865693256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_11
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 447
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e106231b71da7890800000000000000
+      internalID: -7459419506253364768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_12
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 396
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9522bb595d111fd10800000000000000
+      internalID: 2157525305524953689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_13
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 389
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 013673b8994431be0800000000000000
+      internalID: -1507786023982636272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_14
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 409
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6934006f4ee7fdea0800000000000000
+      internalID: -5845814269458758762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_15
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 394
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0b4d1c1ef82d900800000000000000
+      internalID: 707786291232944371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_16
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 417
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f524bb7c91b2d4130800000000000000
+      internalID: 3552543070790304351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_17
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 373
+        width: 62
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b71c6bcf086254e40800000000000000
+      internalID: 5639956443788919163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_18
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 384
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c3705b76ba4cbe0800000000000000
+      internalID: -1457851917454066685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_19
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 366
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 949b4a994bd6ff820800000000000000
+      internalID: 2954200503017584969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_20
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 343
+        width: 42
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a8fdc6f22e78de0800000000000000
+      internalID: -1330846471546762608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_21
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 383
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb39d2bae2636610800000000000000
+      internalID: 1613241851691219956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_22
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 344
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e70653ea5556da0800000000000000
+      internalID: -5952257125792055679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_23
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 360
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a4e2aae21802ce0800000000000000
+      internalID: -1432002644080178556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_24
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 343
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb6045c0a77a7ee20800000000000000
+      internalID: 3379854187999528635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_25
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 338
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bffa832667e6148f0800000000000000
+      internalID: -558043424084152325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_26
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 301
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f590de6542654be00800000000000000
+      internalID: 1059566526416095583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_27
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 284
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caec193c571d4c9e0800000000000000
+      internalID: -1601925263714562388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_28
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 275
+        width: 100
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e76d49e18a6f183e0800000000000000
+      internalID: -2053088753176226178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_29
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 309
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbff6d4e3d9377ce0800000000000000
+      internalID: -1407592776289812549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_30
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 257
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dda41f6effa287090800000000000000
+      internalID: -8036626256463050019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_31
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 241
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ecf89349b5ff95c0800000000000000
+      internalID: -4206373350888899352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_32
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 242
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 581bc743e0f6d68a0800000000000000
+      internalID: -6310265396075384443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_33
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 249
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088f06a54bfb08b90800000000000000
+      internalID: -7241577419480434560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_34
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 239
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e7f19318a16cf3a0800000000000000
+      internalID: -6630317176885479450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_35
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 244
+        width: 42
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d9509d6a9a33170800000000000000
+      internalID: 8157049884168789352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_36
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 239
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10313f6cfcc35c5f0800000000000000
+      internalID: -737116100911492351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_37
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 193
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3d21b04f4f65800800000000000000
+      internalID: 600936929295520698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_38
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 219
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e79e6e16419daf90800000000000000
+      internalID: -6940731720363763744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_39
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 204
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba7d496b5f92e010800000000000000
+      internalID: 1216710064300980924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_40
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 204
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca0f77f79245a460800000000000000
+      internalID: 7252275995409844937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_41
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 203
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2257cbee52f622080800000000000000
+      internalID: -9213679678936812254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_42
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 158
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 706a1fd28040907f0800000000000000
+      internalID: -645980638373894649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_43
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 145
+        width: 46
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d0b221c3a3c94a00800000000000000
+      internalID: 741338721766518998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_44
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 187
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b74ebe572748790800000000000000
+      internalID: -7528766826262267030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_45
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 179
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9373a7a61591e9e0800000000000000
+      internalID: -1593828868578118757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_46
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 147
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 726c461cb47d44ad0800000000000000
+      internalID: -2718811554657810905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_47
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 137
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8a5ecd5936177fd0800000000000000
+      internalID: -2344380645380302196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_48
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 86
+        width: 41
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8b070db3122e40b0800000000000000
+      internalID: -5742615006679725170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_49
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 132
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b60401d2fd3cc090800000000000000
+      internalID: -8012961523900873040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_50
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 117
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0877fd897661ed040800000000000000
+      internalID: 4674198097459378048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_51
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 138
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73f8d8790a7425830800000000000000
+      internalID: 4058384969277214519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_52
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 103
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c5d3a2a14c8c6c0800000000000000
+      internalID: -4122829842200830894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_53
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 121
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f4491bc65cf4380800000000000000
+      internalID: -8984745660954423486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_54
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 115
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f629747058fc270800000000000000
+      internalID: 8272977306814934816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_55
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 100
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b879444339e8ee4b0800000000000000
+      internalID: -5409229339537139829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 87
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bedc3b3807aa4960800000000000000
+      internalID: 7587060176054443696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_57
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 76
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d404b211b3301c0800000000000000
+      internalID: -4538719054533210730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_58
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 62
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9927302daf5c520800000000000000
+      internalID: 2721857329723251139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_59
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 70
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4dc898a319e3c20800000000000000
+      internalID: 3188145266826728679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 34
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90812d66e283e3bd0800000000000000
+      internalID: -2648617758902577143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_61
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 60
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f78a0a765c5e86cd0800000000000000
+      internalID: -2564547351777597313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_62
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 34
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0735ea41cf4a79ed0800000000000000
+      internalID: -2407274073220557968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_63
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 56
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af764f9945bbd790800000000000000
+      internalID: -7504205026273362014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_64
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 33
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b93faa13879e58a0800000000000000
+      internalID: -6314443038182655562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_65
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 45
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bbed093f924d6110800000000000000
+      internalID: 1255733122730683312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_66
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 38
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b353045d0b61b60800000000000000
+      internalID: 7716549441497676569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_67
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 27
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf36187423107c20800000000000000
+      internalID: 3202080382414897099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_68
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 17
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369ce2acb083d2be0800000000000000
+      internalID: -1500481477556647581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_69
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 28
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b280624d90bfd6fa0800000000000000
+      internalID: -5805708324978161621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_70
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 0
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b26a3a8f9946bff40800000000000000
+      internalID: 5763310760614929963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_71
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a68ca26f0631f5c0800000000000000
+      internalID: -4183503139142596953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_72
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 0
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdfa27edc14c95960800000000000000
+      internalID: 7591314275179868127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_73
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 0
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c78eaa9d0a1b39e90800000000000000
+      internalID: -7020072089735731076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_74
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 0
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d3045541a092da20800000000000000
+      internalID: 3085687717029479383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chunk_8_3_over_75
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 0
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b996d456cd6c9a810800000000000000
+      internalID: 1777170177869048219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

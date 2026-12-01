@@ -1,0 +1,152 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89296aa240f9f4f288f35d2ae1de6cbe, type: 3}
+  m_Name: car_boss_skyline
+  m_EditorClassIdentifier: TougeDrift.Game::TougeDrift.Data.CarDataSO
+  id: car_boss_skyline
+  displayName: Shiro custom Skyline-inspired (fictional)
+  role: 'boss: balanced pro, ideal line'
+  nickname: "\u041F\u0440\u0438\u0432\u0438\u0434"
+  playable: 0
+  unlockedByDefault: 0
+  price: 0
+  repRequired: 0
+  tuningBasePrice: 0
+  paintColor: {r: 0.0627451, g: 0.06666667, b: 0.078431375, a: 1}
+  bodyFrames:
+  - {fileID: 1222604125428827769, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: 6046724206092743452, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: 2072689418810792539, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: -3535690640752355748, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: 7608993236641986047, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: -8072180207654113131, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: 6752247782545060817, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: -392366862509972821, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: -9043146139211396709, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: -304100390575432569, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: 1592281336113297299, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: 7872717924953048763, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: 641728456766536649, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: -278247993184830416, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: 7848831159951836442, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: 7433743537356216846, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: -6817775234680128286, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: -4149694723551598895, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: -2560996460791780639, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: -4342931780233709501, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: 4776494321853884157, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: -1897541237873570772, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: 5844389142618671339, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: -8085760720943653819, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: -4730397116511305086, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: 560582364968946371, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: -3842421379845732775, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: -298336090523486042, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: 2366267775131906258, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: -3497490030882406467, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: -6472561022474184368, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  - {fileID: 8515659934370148317, guid: 9539c9155726640bb92b89fd929d5ec2, type: 3}
+  maskFrames:
+  - {fileID: 4290665019161818474, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: 6420640939466631404, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: 6609891064959674741, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: -8085483335137624645, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: -2739258455957524236, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: -3378972918318625985, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: -429538094815997058, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: 713506661132207220, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: 1759141180976398989, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: -3592188344198398977, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: 772960749676027136, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: 3650294791980946932, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: 5437341058669382277, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: -7383143749097705211, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: -5863067412779753035, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: 4106863757783512836, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: 7374499487084083447, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: 501986181667293333, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: 7676165390056000751, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: 4923736759555400425, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: 8835566280961571655, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: -5185040286791846203, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: -264694479454618595, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: -7623845317987960306, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: 8036383165356778294, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: 4181478559018929140, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: 6962068825164497514, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: 2204632226343578860, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: 1225930392300890622, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: -7137508754169829809, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: -2899342227789748717, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  - {fileID: -3435564454450424910, guid: 22f2005cef94448f9af190a3d13ae47e, type: 3}
+  shadowFrames:
+  - {fileID: -3069210446451323785, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: -86615462563478663, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: 1833659366928162874, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: -6322873796795845578, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: 4981811665913181636, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: -7584250947882499092, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: -6268138339882766864, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: -8945173155476325426, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: -2369013714648263667, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: 8929169300249125982, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: -7582791959043925301, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: 7831800599330358460, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: -1569116258431846377, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: 5142257391576276840, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: -4651086422843716047, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: 4510524690485447627, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: -5851819593439920033, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: 6275051031939459476, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: 4556262579887386084, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: 4137512304683218671, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: -156567884070805358, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: -6855723432616896930, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: -473006594713988799, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: -6175167066618267592, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: 2604589930485600597, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: -6670310159815377235, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: -1464959846703564990, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: -2810481309466658560, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: 4529534032188133284, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: -869445215524254540, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: 3368929270926986091, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  - {fileID: 2105095133166715558, guid: fb0bb80e90c2b425f9295c90b667ffa3, type: 3}
+  massKg: 1380
+  wheelbaseM: 2.55
+  weightFront: 0.52
+  yawInertiaK: 1.05
+  weightTransferK: 0.08
+  colliderM: {x: 2.5, y: 4.5}
+  maxSpeedMps: 72.78
+  accelMps2: 2.99
+  brakeMps2: 9.9
+  dragK: 0.00225
+  redlineRpm: 7600
+  idleRpm: 900
+  turboLagSec: 0
+  gears: 6
+  steerMaxLowDeg: 43
+  steerMaxHighDeg: 23.7
+  steerRateLowDegPerS: 270
+  steerRateHighDegPerS: 135
+  lateralGripFront: 1.16
+  lateralGripRear: 1.08
+  driftGripRearMul: 0.908
+  rearTailRatio: 0.807
+  handbrakeGripMul: 0.45
+  driftAngleAssist: 0.2
+  maxDriftAngleDeg: 63
+  driftSustain: 0.8
+  snapOversteerRisk: 0.15
+  scoreHandicap: 1
+  torqueMul: 1

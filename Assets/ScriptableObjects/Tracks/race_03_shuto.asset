@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb72953c87b42412b8b883f022bc3924, type: 3}
+  m_Name: race_03_shuto
+  m_EditorClassIdentifier: TougeDrift.Game::TougeDrift.Data.TrackDataSO
+  id: race_03_shuto
+  displayName: "\u0428\u0443\u0442\u043E-\u0445\u0430\u0439\u0432\u0435\u0439 \u2014 \u0441\u043F\u0440\u0438\u043D\u0442"
+  description: 
+  nameUk: "\u0428\u0443\u0442\u043E-\u0445\u0430\u0439\u0432\u0435\u0439 \u2014 \u0441\u043F\u0440\u0438\u043D\u0442"
+  theme: shuto_rain_night
+  sceneName: Race
+  raceType: 1
+  timeOfDay: 3
+  weather: 1
+  laps: 1
+  warmupLaps: 0
+  timeLimitSeconds: 220
+  requireFinish: 0
+  rounds: 1
+  roundTimeSeconds: 0
+  goldMinRound: 0
+  driftZonesOnly: 0
+  rivalIds:
+  - rival_03_ryu
+  - rival_filler_01
+  - rival_filler_02
+  grid:
+  - rivalId: rival_03_ryu
+    carId: car_fd3s
+    mode: race
+    slot: 2
+  - rivalId: rival_filler_01
+    carId: car_180sx
+    mode: race
+    slot: 1
+  - rivalId: rival_filler_02
+    carId: car_ae86
+    mode: race
+    slot: 4
+  playerSlot: 3
+  checkpointBonusSeconds: 0
+  maxTimeLimitSeconds: 0
+  conePenaltyPoints: 100
+  coneTimePenaltySeconds: 0.3
+  contactPenaltyPoints: 200
+  duelRivalId: rival_03_ryu
+  gripMultiplier: 0.8
+  puddleGripMultiplier: 0.65
+  rain: 1
+  fog: 0
+  offroad: concrete_wall
+  repRequired: 0
+  suddenDeathMeters: 1196.2999
+  tandemSwapAt: 0.5
+  tandemGapMeters: 7
+  medalThresholds:
+  - 3
+  - 2
+  - 1
+  rewardMoney: 401f0000b0360000f0550000i
+  rewardRep: 1e0000003200000050000000i
+  unlocksRaceId: race_04_circuit
+  rewardCarId: 
+  unlockedByDefault: 0

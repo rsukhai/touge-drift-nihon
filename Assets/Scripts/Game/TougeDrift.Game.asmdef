@@ -1,0 +1,13 @@
+{
+    "name": "TougeDrift.Game",
+    "rootNamespace": "TougeDrift",
+    "references": [
+        "TougeDrift.Logic",
+        "Unity.InputSystem",
+        "UnityEngine.UI",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Universal.2D.Runtime",
+        "Unity.RenderPipelines.Core.Runtime"
+    ],
+    "autoReferenced": true
+}

@@ -1,0 +1,1122 @@
+{
+ "id": "race_06_akeno_pass",
+ "theme": "touge_dusk",
+ "timeOfDay": "dusk",
+ "pxPerMeter": 6.0,
+ "ppu": 16,
+ "unitsPerMeter": 0.375,
+ "chunkPx": 512,
+ "chunkMeters": 85.333,
+ "origin": {
+  "x": -256.0,
+  "y": -170.667
+ },
+ "chunksX": 8,
+ "chunksY": 10,
+ "bounds": {
+  "minX": -256.0,
+  "minY": -170.667,
+  "maxX": 426.667,
+  "maxY": 682.667
+ },
+ "backgroundColor": "#123a2e",
+ "layout": "chunk_{X}_{Y}.png (ground+road+props_low, opaque) and chunk_{X}_{Y}_over.png (props_high+overhead, transparent; only if listed). (X,Y) chunk coords; PNG row 0 = north edge; world rect of chunk = [origin.x+X*chunkMeters, +chunkMeters) x [origin.y+Y*chunkMeters, +chunkMeters).",
+ "chunks": [
+  {
+   "x": 0,
+   "y": 0,
+   "file": "chunk_0_0.png"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "file": "chunk_0_1.png"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "file": "chunk_0_2.png"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "file": "chunk_0_3.png"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "file": "chunk_0_4.png"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "file": "chunk_0_5.png"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "file": "chunk_0_6.png",
+   "over": "chunk_0_6_over.png"
+  },
+  {
+   "x": 0,
+   "y": 7,
+   "file": "chunk_0_7.png",
+   "over": "chunk_0_7_over.png"
+  },
+  {
+   "x": 0,
+   "y": 8,
+   "file": "chunk_0_8.png",
+   "over": "chunk_0_8_over.png"
+  },
+  {
+   "x": 0,
+   "y": 9,
+   "file": "chunk_0_9.png"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "file": "chunk_1_0.png",
+   "over": "chunk_1_0_over.png"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "file": "chunk_1_1.png",
+   "over": "chunk_1_1_over.png"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "file": "chunk_1_2.png",
+   "over": "chunk_1_2_over.png"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "file": "chunk_1_3.png",
+   "over": "chunk_1_3_over.png"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "file": "chunk_1_4.png"
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "file": "chunk_1_5.png",
+   "over": "chunk_1_5_over.png"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "file": "chunk_1_6.png",
+   "over": "chunk_1_6_over.png"
+  },
+  {
+   "x": 1,
+   "y": 7,
+   "file": "chunk_1_7.png",
+   "over": "chunk_1_7_over.png"
+  },
+  {
+   "x": 1,
+   "y": 8,
+   "file": "chunk_1_8.png",
+   "over": "chunk_1_8_over.png"
+  },
+  {
+   "x": 1,
+   "y": 9,
+   "file": "chunk_1_9.png"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "file": "chunk_2_0.png",
+   "over": "chunk_2_0_over.png"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "file": "chunk_2_1.png",
+   "over": "chunk_2_1_over.png"
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "file": "chunk_2_2.png",
+   "over": "chunk_2_2_over.png"
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "file": "chunk_2_3.png",
+   "over": "chunk_2_3_over.png"
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "file": "chunk_2_4.png",
+   "over": "chunk_2_4_over.png"
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "file": "chunk_2_5.png",
+   "over": "chunk_2_5_over.png"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "file": "chunk_2_6.png",
+   "over": "chunk_2_6_over.png"
+  },
+  {
+   "x": 2,
+   "y": 7,
+   "file": "chunk_2_7.png",
+   "over": "chunk_2_7_over.png"
+  },
+  {
+   "x": 2,
+   "y": 8,
+   "file": "chunk_2_8.png",
+   "over": "chunk_2_8_over.png"
+  },
+  {
+   "x": 2,
+   "y": 9,
+   "file": "chunk_2_9.png",
+   "over": "chunk_2_9_over.png"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "file": "chunk_3_0.png",
+   "over": "chunk_3_0_over.png"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "file": "chunk_3_1.png",
+   "over": "chunk_3_1_over.png"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "file": "chunk_3_2.png",
+   "over": "chunk_3_2_over.png"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "file": "chunk_3_3.png",
+   "over": "chunk_3_3_over.png"
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "file": "chunk_3_4.png",
+   "over": "chunk_3_4_over.png"
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "file": "chunk_3_5.png",
+   "over": "chunk_3_5_over.png"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "file": "chunk_3_6.png",
+   "over": "chunk_3_6_over.png"
+  },
+  {
+   "x": 3,
+   "y": 7,
+   "file": "chunk_3_7.png",
+   "over": "chunk_3_7_over.png"
+  },
+  {
+   "x": 3,
+   "y": 8,
+   "file": "chunk_3_8.png",
+   "over": "chunk_3_8_over.png"
+  },
+  {
+   "x": 3,
+   "y": 9,
+   "file": "chunk_3_9.png",
+   "over": "chunk_3_9_over.png"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "file": "chunk_4_0.png",
+   "over": "chunk_4_0_over.png"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "file": "chunk_4_1.png"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "file": "chunk_4_2.png",
+   "over": "chunk_4_2_over.png"
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "file": "chunk_4_3.png",
+   "over": "chunk_4_3_over.png"
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "file": "chunk_4_4.png",
+   "over": "chunk_4_4_over.png"
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "file": "chunk_4_5.png",
+   "over": "chunk_4_5_over.png"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "file": "chunk_4_6.png",
+   "over": "chunk_4_6_over.png"
+  },
+  {
+   "x": 4,
+   "y": 7,
+   "file": "chunk_4_7.png",
+   "over": "chunk_4_7_over.png"
+  },
+  {
+   "x": 4,
+   "y": 8,
+   "file": "chunk_4_8.png",
+   "over": "chunk_4_8_over.png"
+  },
+  {
+   "x": 4,
+   "y": 9,
+   "file": "chunk_4_9.png",
+   "over": "chunk_4_9_over.png"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "file": "chunk_5_0.png"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "file": "chunk_5_1.png"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "file": "chunk_5_2.png",
+   "over": "chunk_5_2_over.png"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "file": "chunk_5_3.png",
+   "over": "chunk_5_3_over.png"
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "file": "chunk_5_4.png",
+   "over": "chunk_5_4_over.png"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "file": "chunk_5_5.png",
+   "over": "chunk_5_5_over.png"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "file": "chunk_5_6.png",
+   "over": "chunk_5_6_over.png"
+  },
+  {
+   "x": 5,
+   "y": 7,
+   "file": "chunk_5_7.png"
+  },
+  {
+   "x": 5,
+   "y": 8,
+   "file": "chunk_5_8.png"
+  },
+  {
+   "x": 5,
+   "y": 9,
+   "file": "chunk_5_9.png"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "file": "chunk_6_0.png"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "file": "chunk_6_1.png"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "file": "chunk_6_2.png",
+   "over": "chunk_6_2_over.png"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "file": "chunk_6_3.png",
+   "over": "chunk_6_3_over.png"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "file": "chunk_6_4.png",
+   "over": "chunk_6_4_over.png"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "file": "chunk_6_5.png",
+   "over": "chunk_6_5_over.png"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "file": "chunk_6_6.png",
+   "over": "chunk_6_6_over.png"
+  },
+  {
+   "x": 6,
+   "y": 7,
+   "file": "chunk_6_7.png"
+  },
+  {
+   "x": 6,
+   "y": 8,
+   "file": "chunk_6_8.png"
+  },
+  {
+   "x": 6,
+   "y": 9,
+   "file": "chunk_6_9.png"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "file": "chunk_7_0.png"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "file": "chunk_7_1.png"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "file": "chunk_7_2.png"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "file": "chunk_7_3.png"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "file": "chunk_7_4.png",
+   "over": "chunk_7_4_over.png"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "file": "chunk_7_5.png",
+   "over": "chunk_7_5_over.png"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "file": "chunk_7_6.png",
+   "over": "chunk_7_6_over.png"
+  },
+  {
+   "x": 7,
+   "y": 7,
+   "file": "chunk_7_7.png"
+  },
+  {
+   "x": 7,
+   "y": 8,
+   "file": "chunk_7_8.png"
+  },
+  {
+   "x": 7,
+   "y": 9,
+   "file": "chunk_7_9.png"
+  }
+ ],
+ "skippedProps": {
+  "pine_tree:road overlap": 17,
+  "stone_lantern:road overlap": 1,
+  "pine_tree:overlap": 95,
+  "crowd_flags:overlap": 3,
+  "sakura_tree:overlap": 7,
+  "rice_terrace:overlap": 6,
+  "maple_tree:overlap": 1,
+  "lantern_chochin:overlap": 2,
+  "pagoda:overlap": 1
+ },
+ "placedProps": 704,
+ "visualDecorProps": 1879,
+ "seed": 60799,
+ "animatedProps": [
+  {
+   "type": "lantern_chochin",
+   "x": -117.859,
+   "y": 464.67,
+   "rotDeg": 0.0,
+   "decor": false,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": -73.744,
+   "y": 464.6,
+   "rotDeg": 0.0,
+   "decor": false,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": -51.744,
+   "y": 464.6,
+   "rotDeg": 0.0,
+   "decor": false,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": -29.744,
+   "y": 464.6,
+   "rotDeg": 0.0,
+   "decor": false,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": -7.891,
+   "y": 464.451,
+   "rotDeg": 0.0,
+   "decor": false,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 15.225,
+   "y": 465.02,
+   "rotDeg": 0.0,
+   "decor": false,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 39.597,
+   "y": 478.129,
+   "rotDeg": 0.0,
+   "decor": false,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 49.09,
+   "y": 503.419,
+   "rotDeg": 0.0,
+   "decor": false,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 49.363,
+   "y": 526.078,
+   "rotDeg": 0.0,
+   "decor": false,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 49.3,
+   "y": 547.944,
+   "rotDeg": 0.0,
+   "decor": false,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 49.3,
+   "y": 569.944,
+   "rotDeg": 0.0,
+   "decor": false,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 49.3,
+   "y": 591.944,
+   "rotDeg": 0.0,
+   "decor": false,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 49.3,
+   "y": 613.944,
+   "rotDeg": 0.0,
+   "decor": false,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 8.903,
+   "y": 59.803,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 32.763,
+   "y": 162.499,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 66.428,
+   "y": 168.403,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 118.996,
+   "y": 151.771,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 141.792,
+   "y": 151.54,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 193.779,
+   "y": 167.858,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 222.421,
+   "y": 167.831,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 217.495,
+   "y": 199.868,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 172.741,
+   "y": 184.255,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 143.504,
+   "y": 183.509,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 102.821,
+   "y": 184.13,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 75.203,
+   "y": 201.535,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 112.866,
+   "y": 231.72,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 129.108,
+   "y": 215.613,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 161.251,
+   "y": 231.723,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 205.543,
+   "y": 232.149,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 238.741,
+   "y": 230.397,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 237.43,
+   "y": 254.202,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 348.134,
+   "y": 265.589,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 385.69,
+   "y": 304.241,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 350.1,
+   "y": 298.284,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 323.982,
+   "y": 298.22,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 304.987,
+   "y": 298.054,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 284.249,
+   "y": 314.18,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 230.424,
+   "y": 297.852,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 211.326,
+   "y": 297.955,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 184.992,
+   "y": 297.732,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 154.469,
+   "y": 313.971,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 119.014,
+   "y": 301.45,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 97.854,
+   "y": 326.441,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 76.239,
+   "y": 342.02,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 17.282,
+   "y": 401.391,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 5.184,
+   "y": 413.136,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": -63.835,
+   "y": 448.412,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": -94.704,
+   "y": 432.836,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": -127.29,
+   "y": 432.642,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": -144.764,
+   "y": 463.996,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": -119.573,
+   "y": 481.108,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": -92.518,
+   "y": 481.445,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": -30.667,
+   "y": 481.119,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": -12.22,
+   "y": 465.272,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 12.596,
+   "y": 465.099,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 48.957,
+   "y": 507.188,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  },
+  {
+   "type": "lantern_chochin",
+   "x": 31.803,
+   "y": 537.721,
+   "rotDeg": 0.0,
+   "decor": true,
+   "frames": [
+    "Props/lantern_chochin_f0.png",
+    "Props/lantern_chochin_f1.png"
+   ]
+  }
+ ]
+}

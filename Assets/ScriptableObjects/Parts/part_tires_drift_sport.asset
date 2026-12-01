@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95a9d263c0ec948f39ae3f4804c54d7d, type: 3}
+  m_Name: part_tires_drift_sport
+  m_EditorClassIdentifier: TougeDrift.Game::TougeDrift.Data.TuningPartSO
+  id: part_tires_drift_sport
+  category: 6
+  group: 1
+  tier: 2
+  displayName: "\u0421\u043F\u043E\u0440\u0442 \u0434\u0440\u0438\u0444\u0442-\u0448\u0438\u043D\u0438"
+  description: "\u0420\u0456\u0432\u0435\u043D\u044C 2: \u0448\u0438\u043D\u0438 (gdd/tuning_parts_table.md)."
+  priceFrac: 0.04
+  requiresRep: 120
+  requiresFlag: 
+  exclusiveGroup: tires
+  mods:
+    powerMul: 1
+    torqueMul: 1
+    massDelta: 0
+    gripFrontMul: 1.05
+    gripRearMul: 0.99
+    springMul: 1
+    damperMul: 1
+    rideHeightDelta: 0
+    diffLockMul: 1
+    maxSteerAngleDelta: 0
+    downforceMul: 1
+    brakeMul: 1
+    gearRatioMul: 1
+    driftSustainAdd: 0
+    snapRiskAdd: 0.02
+    maxDriftAngleAdd: 1
+    roughGripMul: 1
+    turboSpoolLagMul: 1

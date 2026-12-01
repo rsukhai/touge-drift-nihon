@@ -1,0 +1,305 @@
+{
+ "id": "race_04_circuit",
+ "theme": "circuit_day",
+ "timeOfDay": "day",
+ "pxPerMeter": 6.0,
+ "ppu": 16,
+ "unitsPerMeter": 0.375,
+ "chunkPx": 512,
+ "chunkMeters": 85.333,
+ "origin": {
+  "x": -512.0,
+  "y": -85.333
+ },
+ "chunksX": 12,
+ "chunksY": 4,
+ "bounds": {
+  "minX": -512.0,
+  "minY": -85.333,
+  "maxX": 512.0,
+  "maxY": 256.0
+ },
+ "backgroundColor": "#74747e",
+ "layout": "chunk_{X}_{Y}.png (ground+road+props_low, opaque) and chunk_{X}_{Y}_over.png (props_high+overhead, transparent; only if listed). (X,Y) chunk coords; PNG row 0 = north edge; world rect of chunk = [origin.x+X*chunkMeters, +chunkMeters) x [origin.y+Y*chunkMeters, +chunkMeters).",
+ "chunks": [
+  {
+   "x": 0,
+   "y": 0,
+   "file": "chunk_0_0.png"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "file": "chunk_0_1.png"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "file": "chunk_0_2.png"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "file": "chunk_0_3.png"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "file": "chunk_1_0.png",
+   "over": "chunk_1_0_over.png"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "file": "chunk_1_1.png",
+   "over": "chunk_1_1_over.png"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "file": "chunk_1_2.png",
+   "over": "chunk_1_2_over.png"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "file": "chunk_1_3.png"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "file": "chunk_2_0.png",
+   "over": "chunk_2_0_over.png"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "file": "chunk_2_1.png"
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "file": "chunk_2_2.png",
+   "over": "chunk_2_2_over.png"
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "file": "chunk_2_3.png",
+   "over": "chunk_2_3_over.png"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "file": "chunk_3_0.png",
+   "over": "chunk_3_0_over.png"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "file": "chunk_3_1.png"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "file": "chunk_3_2.png",
+   "over": "chunk_3_2_over.png"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "file": "chunk_3_3.png",
+   "over": "chunk_3_3_over.png"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "file": "chunk_4_0.png",
+   "over": "chunk_4_0_over.png"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "file": "chunk_4_1.png",
+   "over": "chunk_4_1_over.png"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "file": "chunk_4_2.png",
+   "over": "chunk_4_2_over.png"
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "file": "chunk_4_3.png"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "file": "chunk_5_0.png",
+   "over": "chunk_5_0_over.png"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "file": "chunk_5_1.png",
+   "over": "chunk_5_1_over.png"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "file": "chunk_5_2.png",
+   "over": "chunk_5_2_over.png"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "file": "chunk_5_3.png",
+   "over": "chunk_5_3_over.png"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "file": "chunk_6_0.png",
+   "over": "chunk_6_0_over.png"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "file": "chunk_6_1.png",
+   "over": "chunk_6_1_over.png"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "file": "chunk_6_2.png"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "file": "chunk_6_3.png"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "file": "chunk_7_0.png",
+   "over": "chunk_7_0_over.png"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "file": "chunk_7_1.png",
+   "over": "chunk_7_1_over.png"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "file": "chunk_7_2.png"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "file": "chunk_7_3.png"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "file": "chunk_8_0.png",
+   "over": "chunk_8_0_over.png"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "file": "chunk_8_1.png",
+   "over": "chunk_8_1_over.png"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "file": "chunk_8_2.png"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "file": "chunk_8_3.png"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "file": "chunk_9_0.png",
+   "over": "chunk_9_0_over.png"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "file": "chunk_9_1.png",
+   "over": "chunk_9_1_over.png"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "file": "chunk_9_2.png"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "file": "chunk_9_3.png"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "file": "chunk_10_0.png",
+   "over": "chunk_10_0_over.png"
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "file": "chunk_10_1.png",
+   "over": "chunk_10_1_over.png"
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "file": "chunk_10_2.png"
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "file": "chunk_10_3.png"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "file": "chunk_11_0.png"
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "file": "chunk_11_1.png",
+   "over": "chunk_11_1_over.png"
+  },
+  {
+   "x": 11,
+   "y": 2,
+   "file": "chunk_11_2.png"
+  },
+  {
+   "x": 11,
+   "y": 3,
+   "file": "chunk_11_3.png"
+  }
+ ],
+ "skippedProps": {
+  "warehouse:road overlap": 2,
+  "building_small:road overlap": 15,
+  "container_blue:overlap": 34,
+  "container_red:overlap": 16,
+  "sakura_tree:overlap": 4,
+  "container_green:overlap": 2
+ },
+ "placedProps": 379,
+ "visualDecorProps": 85,
+ "seed": 60799,
+ "animatedProps": []
+}

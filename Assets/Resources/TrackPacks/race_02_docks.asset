@@ -1,0 +1,148 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6f0c642c85e741c0a73a7c509ce3435, type: 3}
+  m_Name: race_02_docks
+  m_EditorClassIdentifier: TougeDrift.Game::TougeDrift.Tracks.TrackPackSO
+  trackId: race_02_docks
+  geometry: {fileID: 4900000, guid: 61492f6eb8aa6487c93d5a9e765cdd13, type: 3}
+  meta: {fileID: 4900000, guid: 6762affc1bfc24bdab8a6d4062b0cba3, type: 3}
+  chunkSprites:
+  - {fileID: 21300000, guid: 1da2f59ee26b844148761f23a4206e88, type: 3}
+  - {fileID: 21300000, guid: 6a5ea430949874744b5f9ab40fed3df7, type: 3}
+  - {fileID: 21300000, guid: 4a22a183b331b454eb181e1a817b2f83, type: 3}
+  - {fileID: 21300000, guid: 813598f2cd2b74f0ca5f5d78073d0568, type: 3}
+  - {fileID: 21300000, guid: b3de5cb6704ce48218ce5b0d94145a6f, type: 3}
+  - {fileID: 21300000, guid: 84796e1d34870485d98251520e637acc, type: 3}
+  - {fileID: 21300000, guid: 1fe2b7bb7364e42cc804220866a51d16, type: 3}
+  - {fileID: 21300000, guid: 3670f50bc7314456ea6bc9a3030163ba, type: 3}
+  - {fileID: 21300000, guid: 3f157b109e1a54313927796223056811, type: 3}
+  - {fileID: 21300000, guid: d2ebce0a2e1e44175900a7e0eef46a66, type: 3}
+  - {fileID: 21300000, guid: ccb09de554e3e419aa19d24c95478af7, type: 3}
+  - {fileID: 21300000, guid: c3f910b6c8a4047c2b6bb4ad3682ab59, type: 3}
+  - {fileID: 21300000, guid: 7c4bacd8226774efba8c45b11f9e1165, type: 3}
+  - {fileID: 21300000, guid: 9f7ca2c0241c84115b490ac6c50d8409, type: 3}
+  - {fileID: 21300000, guid: db5fe99e1bee84c3f8a9e33639d13ae5, type: 3}
+  - {fileID: 21300000, guid: 49c3936ecbfa84277821742b76497551, type: 3}
+  - {fileID: 21300000, guid: d43f7cf3da6134ba695a8d5841860958, type: 3}
+  - {fileID: 21300000, guid: cabf5622086d043a7b298a2bdbbbaffc, type: 3}
+  - {fileID: 21300000, guid: 43b9a0e2f7b3046abbde6ada9833cb01, type: 3}
+  - {fileID: 21300000, guid: d118ef873c1e44f20b995c095732e177, type: 3}
+  - {fileID: 21300000, guid: af2985387987242f7aaca2440608889b, type: 3}
+  - {fileID: 21300000, guid: 6b108c79fed84443c834b52ffdfb9aa3, type: 3}
+  - {fileID: 21300000, guid: 695540b66409f4843b853219f73295d5, type: 3}
+  - {fileID: 21300000, guid: 4c4da8c53bf2a455194c6e8ce351ab3d, type: 3}
+  - {fileID: 21300000, guid: 945bbb7123ec64d1eadfb1660589a42e, type: 3}
+  - {fileID: 21300000, guid: df2fef892bc424c1e9021d4b73f7100b, type: 3}
+  - {fileID: 21300000, guid: 443246548d3254762a4b897e65962955, type: 3}
+  - {fileID: 21300000, guid: 8ad0cec0f632c4fdc920c7938b18534a, type: 3}
+  - {fileID: 21300000, guid: defe124b353c44011817fe9197b347c6, type: 3}
+  - {fileID: 21300000, guid: 3a5dd41f6a2544544811b153e64216c9, type: 3}
+  - {fileID: 21300000, guid: 7bf9528c510cf44d69782604d7741a79, type: 3}
+  - {fileID: 21300000, guid: 30d4771d7a61e485392afbf96a28f97a, type: 3}
+  - {fileID: 21300000, guid: 53e9b7840af9444afb71ecf50a547e7c, type: 3}
+  - {fileID: 21300000, guid: 4ad40351aeaef4555a0507bf4620ed11, type: 3}
+  - {fileID: 21300000, guid: f2c702f33226a40ae9296d2648eac498, type: 3}
+  - {fileID: 21300000, guid: f6971985eb4cb43adb176d45d19dd6e3, type: 3}
+  - {fileID: 21300000, guid: aae04b165ed73409ca7522654dd9d135, type: 3}
+  - {fileID: 21300000, guid: b1c63476713af4bc290d9e096aaa3cdb, type: 3}
+  - {fileID: 21300000, guid: 6a108da84307343e2878af3dd688ee62, type: 3}
+  - {fileID: 21300000, guid: 7d2513f7e00c94553bef4d2b6c616f9a, type: 3}
+  - {fileID: 21300000, guid: 44912833126b14083b254ed561e4665e, type: 3}
+  - {fileID: 21300000, guid: cf059b544a1b64763b9ba828d03bdd05, type: 3}
+  - {fileID: 21300000, guid: 933e17e9b7c154ce18e18af1911cdaea, type: 3}
+  - {fileID: 21300000, guid: 66cb6bf3ec5794979bd6bc8fb25e63ec, type: 3}
+  - {fileID: 21300000, guid: d5ef6023b168a42de828d72fcd185143, type: 3}
+  - {fileID: 21300000, guid: 409d5c94f2f49416ea526b664151d289, type: 3}
+  - {fileID: 21300000, guid: 0cd42f99e075c498fa2d0d2a0e11e5de, type: 3}
+  - {fileID: 21300000, guid: 42a9db0a1986b4ed39b6821b18d15864, type: 3}
+  chunkCoords:
+  - {x: 0, y: 0}
+  - {x: 0, y: 1}
+  - {x: 0, y: 2}
+  - {x: 0, y: 3}
+  - {x: 0, y: 4}
+  - {x: 0, y: 5}
+  - {x: 1, y: 0}
+  - {x: 1, y: 1}
+  - {x: 1, y: 2}
+  - {x: 1, y: 3}
+  - {x: 1, y: 4}
+  - {x: 1, y: 5}
+  - {x: 2, y: 0}
+  - {x: 2, y: 1}
+  - {x: 2, y: 2}
+  - {x: 2, y: 3}
+  - {x: 2, y: 4}
+  - {x: 2, y: 5}
+  - {x: 3, y: 0}
+  - {x: 3, y: 1}
+  - {x: 3, y: 2}
+  - {x: 3, y: 3}
+  - {x: 3, y: 4}
+  - {x: 3, y: 5}
+  - {x: 4, y: 0}
+  - {x: 4, y: 1}
+  - {x: 4, y: 2}
+  - {x: 4, y: 3}
+  - {x: 4, y: 4}
+  - {x: 4, y: 5}
+  - {x: 5, y: 0}
+  - {x: 5, y: 1}
+  - {x: 5, y: 2}
+  - {x: 5, y: 3}
+  - {x: 5, y: 4}
+  - {x: 5, y: 5}
+  - {x: 6, y: 0}
+  - {x: 6, y: 1}
+  - {x: 6, y: 2}
+  - {x: 6, y: 3}
+  - {x: 6, y: 4}
+  - {x: 6, y: 5}
+  - {x: 7, y: 0}
+  - {x: 7, y: 1}
+  - {x: 7, y: 2}
+  - {x: 7, y: 3}
+  - {x: 7, y: 4}
+  - {x: 7, y: 5}
+  overSprites:
+  - {fileID: 21300000, guid: 5320e0592b41646f2866fa861eba782c, type: 3}
+  - {fileID: 21300000, guid: 8fa54eeb56134490d8c2aceee7dc6ad0, type: 3}
+  overCoords:
+  - {x: 2, y: 2}
+  - {x: 2, y: 3}
+  coneSprite: {fileID: 21300000, guid: 8d3b83f132d604c479d7ba4e02738e94, type: 3}
+  fujiBackdrop: {fileID: 21300000, guid: 5da61fb50a0044481b6452a5a512f20b, type: 3}
+  animSprites:
+  - name: Props/neon_sign_kanji_a_f0.png
+    sprite: {fileID: 21300000, guid: 4115eb4d0e8cb4a38add38ee14cc305e, type: 3}
+  - name: Props/neon_sign_kanji_a_f1.png
+    sprite: {fileID: 21300000, guid: ff0533e2d903347a0bd82abfedc9eda7, type: 3}
+  - name: Props/neon_sign_kanji_a_f2.png
+    sprite: {fileID: 21300000, guid: 61184636f725a4efb96448bf32fb5bc0, type: 3}
+  - name: Props/neon_sign_kanji_a_f3.png
+    sprite: {fileID: 21300000, guid: afb12bfb6d3584f3d9703465ceefd066, type: 3}
+  - name: Props/neon_sign_kanji_b_f0.png
+    sprite: {fileID: 21300000, guid: 9ca01a401efeb4eb4a23d66aaf9d7714, type: 3}
+  - name: Props/neon_sign_kanji_b_f1.png
+    sprite: {fileID: 21300000, guid: 07b41c83e3b8d46ea86a5b734ca5c510, type: 3}
+  - name: Props/neon_sign_kanji_b_f2.png
+    sprite: {fileID: 21300000, guid: 56f64642a8fc5400a817e09095329575, type: 3}
+  - name: Props/neon_sign_kanji_b_f3.png
+    sprite: {fileID: 21300000, guid: 1bebd2a77ac39464d92ffb262903cdb5, type: 3}
+  - name: Props/neon_sign_kanji_c_f0.png
+    sprite: {fileID: 21300000, guid: a03257a58d94845729d7893b9e915880, type: 3}
+  - name: Props/neon_sign_kanji_c_f1.png
+    sprite: {fileID: 21300000, guid: c0f6b35034f174a5d9b1952fac6bc383, type: 3}
+  - name: Props/neon_sign_kanji_c_f2.png
+    sprite: {fileID: 21300000, guid: f1b0ecf23270e41f4a55e0c5259b198d, type: 3}
+  - name: Props/neon_sign_kanji_c_f3.png
+    sprite: {fileID: 21300000, guid: 6c039d9496c4b4686a86a07d078c64bb, type: 3}

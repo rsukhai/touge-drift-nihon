@@ -1,0 +1,1016 @@
+fileFormatVersion: 2
+guid: fb0bb80e90c2b425f9295c90b667ffa3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3069210446451323785
+    second: car_boss_skyline_shadow_0
+  - first:
+      213: -86615462563478663
+    second: car_boss_skyline_shadow_1
+  - first:
+      213: 1833659366928162874
+    second: car_boss_skyline_shadow_2
+  - first:
+      213: -6322873796795845578
+    second: car_boss_skyline_shadow_3
+  - first:
+      213: 4981811665913181636
+    second: car_boss_skyline_shadow_4
+  - first:
+      213: -7584250947882499092
+    second: car_boss_skyline_shadow_5
+  - first:
+      213: -6268138339882766864
+    second: car_boss_skyline_shadow_6
+  - first:
+      213: -8945173155476325426
+    second: car_boss_skyline_shadow_7
+  - first:
+      213: -2369013714648263667
+    second: car_boss_skyline_shadow_8
+  - first:
+      213: 8929169300249125982
+    second: car_boss_skyline_shadow_9
+  - first:
+      213: -7582791959043925301
+    second: car_boss_skyline_shadow_10
+  - first:
+      213: 7831800599330358460
+    second: car_boss_skyline_shadow_11
+  - first:
+      213: -1569116258431846377
+    second: car_boss_skyline_shadow_12
+  - first:
+      213: 5142257391576276840
+    second: car_boss_skyline_shadow_13
+  - first:
+      213: -4651086422843716047
+    second: car_boss_skyline_shadow_14
+  - first:
+      213: 4510524690485447627
+    second: car_boss_skyline_shadow_15
+  - first:
+      213: -5851819593439920033
+    second: car_boss_skyline_shadow_16
+  - first:
+      213: 6275051031939459476
+    second: car_boss_skyline_shadow_17
+  - first:
+      213: 4556262579887386084
+    second: car_boss_skyline_shadow_18
+  - first:
+      213: 4137512304683218671
+    second: car_boss_skyline_shadow_19
+  - first:
+      213: -156567884070805358
+    second: car_boss_skyline_shadow_20
+  - first:
+      213: -6855723432616896930
+    second: car_boss_skyline_shadow_21
+  - first:
+      213: -473006594713988799
+    second: car_boss_skyline_shadow_22
+  - first:
+      213: -6175167066618267592
+    second: car_boss_skyline_shadow_23
+  - first:
+      213: 2604589930485600597
+    second: car_boss_skyline_shadow_24
+  - first:
+      213: -6670310159815377235
+    second: car_boss_skyline_shadow_25
+  - first:
+      213: -1464959846703564990
+    second: car_boss_skyline_shadow_26
+  - first:
+      213: -2810481309466658560
+    second: car_boss_skyline_shadow_27
+  - first:
+      213: 4529534032188133284
+    second: car_boss_skyline_shadow_28
+  - first:
+      213: -869445215524254540
+    second: car_boss_skyline_shadow_29
+  - first:
+      213: 3368929270926986091
+    second: car_boss_skyline_shadow_30
+  - first:
+      213: 2105095133166715558
+    second: car_boss_skyline_shadow_31
+  - first:
+      213: -617755378946457664
+    second: car_boss_skyline_shadow_32
+  - first:
+      213: -3227543740965735195
+    second: car_boss_skyline_shadow_33
+  - first:
+      213: 8031312753454887723
+    second: car_boss_skyline_shadow_34
+  - first:
+      213: 7404293087467864908
+    second: car_boss_skyline_shadow_35
+  - first:
+      213: -5625903391424209671
+    second: car_boss_skyline_shadow_36
+  - first:
+      213: 1979513064007114940
+    second: car_boss_skyline_shadow_37
+  - first:
+      213: -5102182221409076546
+    second: car_boss_skyline_shadow_38
+  - first:
+      213: -6244305662025997850
+    second: car_boss_skyline_shadow_39
+  - first:
+      213: 6909548865193920052
+    second: car_boss_skyline_shadow_40
+  - first:
+      213: -2753670110604113308
+    second: car_boss_skyline_shadow_41
+  - first:
+      213: 4905763325977831264
+    second: car_boss_skyline_shadow_42
+  - first:
+      213: -6010851757730455383
+    second: car_boss_skyline_shadow_43
+  - first:
+      213: 7621154295675144649
+    second: car_boss_skyline_shadow_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77cc95e3c59f765d0800000000000000
+      internalID: -3069210446451323785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97309d912b74ccef0800000000000000
+      internalID: -86615462563478663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3022d4aa77727910800000000000000
+      internalID: 1833659366928162874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634bb5628c3a048a0800000000000000
+      internalID: -6322873796795845578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5f6acb053f22540800000000000000
+      internalID: 4981811665913181636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce34b0c22f35fb690800000000000000
+      internalID: -7584250947882499092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fde740d3691309a0800000000000000
+      internalID: -6268138339882766864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb397d986c5cd380800000000000000
+      internalID: -8945173155476325426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d049c5ef3929f1fd0800000000000000
+      internalID: -2369013714648263667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_9
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e542ca87b28caeb70800000000000000
+      internalID: 8929169300249125982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_10
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca9f7b73e284c690800000000000000
+      internalID: -7582791959043925301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_11
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb407c2862520bc60800000000000000
+      internalID: 7831800599330358460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_12
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71831e49311693ae0800000000000000
+      internalID: -1569116258431846377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_13
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86fd7805ad7fc5740800000000000000
+      internalID: 5142257391576276840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_14
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e02ca7a85047fb0800000000000000
+      internalID: -4651086422843716047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_15
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb8307ee4a989e30800000000000000
+      internalID: 4510524690485447627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f50c75385192acea0800000000000000
+      internalID: -5851819593439920033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_17
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499233abaa5751750800000000000000
+      internalID: 6275051031939459476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_18
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eda7912da81b3f30800000000000000
+      internalID: 4556262579887386084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_19
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe6737605856b6930800000000000000
+      internalID: 4137512304683218671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_20
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 290a9b6c652c3ddf0800000000000000
+      internalID: -156567884070805358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_21
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e565c887cd39bd0a0800000000000000
+      internalID: -6855723432616896930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_22
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141d7a9120b8f69f0800000000000000
+      internalID: -473006594713988799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_23
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 838f68535466d4aa0800000000000000
+      internalID: -6175167066618267592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5515728fdbc552420800000000000000
+      internalID: 2604589930485600597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_25
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae768e104c4e63a0800000000000000
+      internalID: -6670310159815377235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_26
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 247f507f7ca6babe0800000000000000
+      internalID: -1464959846703564990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_27
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0097d5db32a2ff8d0800000000000000
+      internalID: -2810481309466658560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_28
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4afcd9a24332cde30800000000000000
+      internalID: 4529534032188133284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_29
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc8309de2c1fe3f0800000000000000
+      internalID: -869445215524254540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_30
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6bc4039257d0ce20800000000000000
+      internalID: 3368929270926986091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_boss_skyline_shadow_31
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a24ececedcc63d10800000000000000
+      internalID: 2105095133166715558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      car_boss_skyline_shadow_0: -3069210446451323785
+      car_boss_skyline_shadow_1: -86615462563478663
+      car_boss_skyline_shadow_10: -7582791959043925301
+      car_boss_skyline_shadow_11: 7831800599330358460
+      car_boss_skyline_shadow_12: -1569116258431846377
+      car_boss_skyline_shadow_13: 5142257391576276840
+      car_boss_skyline_shadow_14: -4651086422843716047
+      car_boss_skyline_shadow_15: 4510524690485447627
+      car_boss_skyline_shadow_16: -5851819593439920033
+      car_boss_skyline_shadow_17: 6275051031939459476
+      car_boss_skyline_shadow_18: 4556262579887386084
+      car_boss_skyline_shadow_19: 4137512304683218671
+      car_boss_skyline_shadow_2: 1833659366928162874
+      car_boss_skyline_shadow_20: -156567884070805358
+      car_boss_skyline_shadow_21: -6855723432616896930
+      car_boss_skyline_shadow_22: -473006594713988799
+      car_boss_skyline_shadow_23: -6175167066618267592
+      car_boss_skyline_shadow_24: 2604589930485600597
+      car_boss_skyline_shadow_25: -6670310159815377235
+      car_boss_skyline_shadow_26: -1464959846703564990
+      car_boss_skyline_shadow_27: -2810481309466658560
+      car_boss_skyline_shadow_28: 4529534032188133284
+      car_boss_skyline_shadow_29: -869445215524254540
+      car_boss_skyline_shadow_3: -6322873796795845578
+      car_boss_skyline_shadow_30: 3368929270926986091
+      car_boss_skyline_shadow_31: 2105095133166715558
+      car_boss_skyline_shadow_32: -617755378946457664
+      car_boss_skyline_shadow_33: -3227543740965735195
+      car_boss_skyline_shadow_34: 8031312753454887723
+      car_boss_skyline_shadow_35: 7404293087467864908
+      car_boss_skyline_shadow_36: -5625903391424209671
+      car_boss_skyline_shadow_37: 1979513064007114940
+      car_boss_skyline_shadow_38: -5102182221409076546
+      car_boss_skyline_shadow_39: -6244305662025997850
+      car_boss_skyline_shadow_4: 4981811665913181636
+      car_boss_skyline_shadow_40: 6909548865193920052
+      car_boss_skyline_shadow_41: -2753670110604113308
+      car_boss_skyline_shadow_42: 4905763325977831264
+      car_boss_skyline_shadow_43: -6010851757730455383
+      car_boss_skyline_shadow_44: 7621154295675144649
+      car_boss_skyline_shadow_5: -7584250947882499092
+      car_boss_skyline_shadow_6: -6268138339882766864
+      car_boss_skyline_shadow_7: -8945173155476325426
+      car_boss_skyline_shadow_8: -2369013714648263667
+      car_boss_skyline_shadow_9: 8929169300249125982
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

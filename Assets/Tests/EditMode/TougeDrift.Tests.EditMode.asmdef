@@ -1,0 +1,10 @@
+{
+    "name": "TougeDrift.Tests.EditMode",
+    "rootNamespace": "TougeDrift.Tests",
+    "references": ["UnityEngine.TestRunner","UnityEditor.TestRunner","TougeDrift.Logic","TougeDrift.Game","TougeDrift.Editor"],
+    "includePlatforms": ["Editor"],
+    "overrideReferences": true,
+    "precompiledReferences": ["nunit.framework.dll"],
+    "autoReferenced": false,
+    "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}

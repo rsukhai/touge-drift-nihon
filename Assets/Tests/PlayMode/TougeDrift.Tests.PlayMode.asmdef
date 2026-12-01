@@ -1,0 +1,9 @@
+{
+    "name": "TougeDrift.Tests.PlayMode",
+    "rootNamespace": "TougeDrift.Tests",
+    "references": ["UnityEngine.TestRunner","UnityEditor.TestRunner","TougeDrift.Logic","TougeDrift.Game","Unity.InputSystem"],
+    "overrideReferences": true,
+    "precompiledReferences": ["nunit.framework.dll"],
+    "autoReferenced": false,
+    "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}

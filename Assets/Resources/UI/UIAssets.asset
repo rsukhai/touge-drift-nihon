@@ -1,0 +1,179 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30d1487da16d0421086bdbbdaeacadda, type: 3}
+  m_Name: UIAssets
+  m_EditorClassIdentifier: TougeDrift.Game::TougeDrift.UI.UIAssets
+  font8: {fileID: 2800000, guid: f58dc7b3595044946856e912fd9b5231, type: 3}
+  font16: {fileID: 2800000, guid: 203604944ea18477dae9a0d9870fe7b0, type: 3}
+  font8Json: {fileID: 4900000, guid: c6e7fd3dd2e6845afb6000d2e08dbe62, type: 3}
+  font16Json: {fileID: 4900000, guid: b42af3f48b1c546b5a1cb593f5c3132c, type: 3}
+  sprites:
+  - name: angle_arc
+    sprite: {fileID: 21300000, guid: d04064dc1d9b842648200e2f0d9b3220, type: 3}
+  - name: angle_needle
+    sprite: {fileID: 21300000, guid: 6a1bc3249611d48cb9d2605e936bd01c, type: 3}
+  - name: bar_frame
+    sprite: {fileID: 21300000, guid: fc48fb9c1261140ac90cc985d67720ab, type: 3}
+  - name: bg_neon_city
+    sprite: {fileID: 21300000, guid: beffeb919d5a349118a614a13d095c32, type: 3}
+  - name: bg_sakura
+    sprite: {fileID: 21300000, guid: 4593d10ea9e6f4220918e01a8c97bd1a, type: 3}
+  - name: bg_title_fuji
+    sprite: {fileID: 21300000, guid: adb22563792604615acda1db14febb84, type: 3}
+  - name: button_disabled
+    sprite: {fileID: 21300000, guid: b856e1927476042ecb3d71a1c4ed2ae6, type: 3}
+  - name: button_hover
+    sprite: {fileID: 21300000, guid: 75b6e59ad90ad49539df1b659a812695, type: 3}
+  - name: button_normal
+    sprite: {fileID: 21300000, guid: 233663e3d9fa54f19adf4d9846165cf6, type: 3}
+  - name: button_pressed
+    sprite: {fileID: 21300000, guid: a669663fd46754c0e8397a31015eff60, type: 3}
+  - name: button_primary_disabled
+    sprite: {fileID: 21300000, guid: f760257155a0240b793968208d9733ea, type: 3}
+  - name: button_primary_hover
+    sprite: {fileID: 21300000, guid: ef80e1b7fc77b44f19b6c3c2b355a065, type: 3}
+  - name: button_primary_normal
+    sprite: {fileID: 21300000, guid: 95fa2b55f707e42c19a323d0296c3eb1, type: 3}
+  - name: button_primary_pressed
+    sprite: {fileID: 21300000, guid: bded4aa81f1ed47e7959342796914394, type: 3}
+  - name: combo_bar_back
+    sprite: {fileID: 21300000, guid: 6f76c3412878642ec940bd06905d6784, type: 3}
+  - name: combo_bar_fill
+    sprite: {fileID: 21300000, guid: 60d55f5613b80474e90be8633add0118, type: 3}
+  - name: cursor_arrow
+    sprite: {fileID: 21300000, guid: e1b1e45583178499b936eb0a61ab5bdc, type: 3}
+  - name: focus_frame
+    sprite: {fileID: 21300000, guid: 116104ae4709144e79d048d81617f989, type: 3}
+  - name: font_8
+    sprite: {fileID: 21300000, guid: f58dc7b3595044946856e912fd9b5231, type: 3}
+  - name: font_16
+    sprite: {fileID: 21300000, guid: 203604944ea18477dae9a0d9870fe7b0, type: 3}
+  - name: fuji_sprite
+    sprite: {fileID: 21300000, guid: d4ab28b47baf245ce8663708a59ffe07, type: 3}
+  - name: icon_lap
+    sprite: {fileID: 21300000, guid: 6ae9e329c7d814b5ca5f9ad89281452a, type: 3}
+  - name: icon_new
+    sprite: {fileID: 21300000, guid: a41d7c5d59b60486a914170cfc36144e, type: 3}
+  - name: icon_pos
+    sprite: {fileID: 21300000, guid: db6e8ac0b40a240aa9540e19b792c8ac, type: 3}
+  - name: icons_8
+    sprite: {fileID: 21300000, guid: b5744ba6fdd3e43f789d39a179bc31e9, type: 3}
+  - name: logo
+    sprite: {fileID: 21300000, guid: 06c5015c3c5dd44c3a59fa594186dfc0, type: 3}
+  - name: medal_bronze_12
+    sprite: {fileID: 21300000, guid: cb5c2f7e371454b75b621dab10a7e7cf, type: 3}
+  - name: medal_bronze_32
+    sprite: {fileID: 21300000, guid: dec0549999c0d4b3185bb260f86b425c, type: 3}
+  - name: medal_gold_12
+    sprite: {fileID: 21300000, guid: e278c3870561e46ebb473fe247a2db83, type: 3}
+  - name: medal_gold_32
+    sprite: {fileID: 21300000, guid: 984efb8ebdcca4e24a3f430ab378368f, type: 3}
+  - name: medal_none_12
+    sprite: {fileID: 21300000, guid: e923c3f9e705d4449ab7cb9ab68d8edb, type: 3}
+  - name: medal_none_32
+    sprite: {fileID: 21300000, guid: ba5c18b19ebc24e6c9c336765ef396d8, type: 3}
+  - name: medal_silver_12
+    sprite: {fileID: 21300000, guid: 1d076f3ea382142c6b3ebdaad2349c03, type: 3}
+  - name: medal_silver_32
+    sprite: {fileID: 21300000, guid: fd136b0b1b5404cfca8bc04bd6c23268, type: 3}
+  - name: minimap_frame
+    sprite: {fileID: 21300000, guid: 7d7fe297589ac439b97389aa5b4acbdc, type: 3}
+  - name: nametag
+    sprite: {fileID: 21300000, guid: d25635dda2f534aaeaa54fdf536b02e5, type: 3}
+  - name: panel_dark
+    sprite: {fileID: 21300000, guid: 99aade8172d6a4a66b6953a6a6bd918d, type: 3}
+  - name: panel_light
+    sprite: {fileID: 21300000, guid: 156468cb947414ecfb46c1525a28eae2, type: 3}
+  - name: panel_pink
+    sprite: {fileID: 21300000, guid: 432c54525dcd44518957407c038f9a27, type: 3}
+  - name: panel_warm
+    sprite: {fileID: 21300000, guid: e710c57eec466492aba4b908ee14465b, type: 3}
+  - name: portrait_aiko_24
+    sprite: {fileID: 21300000, guid: 88ab2823d11594813a27490d12471dba, type: 3}
+  - name: portrait_aiko_48
+    sprite: {fileID: 21300000, guid: 87f7e7390ed3c49b3b155de6efc8b1cc, type: 3}
+  - name: portrait_goro_24
+    sprite: {fileID: 21300000, guid: 803b858f98c604fbc8130ac6841613ad, type: 3}
+  - name: portrait_goro_48
+    sprite: {fileID: 21300000, guid: 6abc9e3b1a81d4afc85128fe4ac68cfe, type: 3}
+  - name: portrait_kaito_24
+    sprite: {fileID: 21300000, guid: c0dfdef09fd154fb09d894404803ac0f, type: 3}
+  - name: portrait_kaito_48
+    sprite: {fileID: 21300000, guid: d93cfcf65be1a4e15abdd60336deaa73, type: 3}
+  - name: portrait_kenji_24
+    sprite: {fileID: 21300000, guid: a937f7432885341168526bbdea828ada, type: 3}
+  - name: portrait_kenji_48
+    sprite: {fileID: 21300000, guid: 68463e7c2e54b49ec88a14d29e81a826, type: 3}
+  - name: portrait_mika_24
+    sprite: {fileID: 21300000, guid: 7db3f4ed523eb4dde9885d2daf7104c6, type: 3}
+  - name: portrait_mika_48
+    sprite: {fileID: 21300000, guid: 8d4f8db4596ce422d9e3b922190ecf4d, type: 3}
+  - name: portrait_oki_24
+    sprite: {fileID: 21300000, guid: c790512537a544883920ad02d6395e28, type: 3}
+  - name: portrait_oki_48
+    sprite: {fileID: 21300000, guid: e21382d48292b47219af39a5c64f5731, type: 3}
+  - name: portrait_ren_24
+    sprite: {fileID: 21300000, guid: cbe52d37200624f8db0db2bde67e6eb8, type: 3}
+  - name: portrait_ren_48
+    sprite: {fileID: 21300000, guid: 60b6ef18fc96b4a689e0ca81d5454bae, type: 3}
+  - name: portrait_ryu_24
+    sprite: {fileID: 21300000, guid: bde026a9511904d369ab57b8ea5d9119, type: 3}
+  - name: portrait_ryu_48
+    sprite: {fileID: 21300000, guid: 101f0e9bdc6214ec09d617304eef395d, type: 3}
+  - name: portrait_shiro_24
+    sprite: {fileID: 21300000, guid: d0dca2c9f1ef5409fb47d5598c1f9b76, type: 3}
+  - name: portrait_shiro_48
+    sprite: {fileID: 21300000, guid: 5293fae67bb8c4b00b598ee96e13ecc4, type: 3}
+  - name: portrait_yuna_24
+    sprite: {fileID: 21300000, guid: c8161972e378040579c9ef4f4bb6328e, type: 3}
+  - name: portrait_yuna_48
+    sprite: {fileID: 21300000, guid: 00909c80f7ef94db4a6b88339a679f7a, type: 3}
+  - name: revbar_back
+    sprite: {fileID: 21300000, guid: 499e960f94b984a77b4022c0cea418e3, type: 3}
+  - name: revbar_fill
+    sprite: {fileID: 21300000, guid: 01f6480e2a6844016823c941bce15d90, type: 3}
+  - name: revbar_fill_redline
+    sprite: {fileID: 21300000, guid: ddb82dfc3bd284cf5939c91179c66231, type: 3}
+  - name: sign_toge_24
+    sprite: {fileID: 21300000, guid: 9b5b9830e15514085868277dc002f3fd, type: 3}
+  - name: speedo_dial
+    sprite: {fileID: 21300000, guid: 3e59756d3477e40dc9f9c71a6a1cb91e, type: 3}
+  - name: speedo_needle
+    sprite: {fileID: 21300000, guid: 10a2df32d12714f0c9f7c0608f99ed82, type: 3}
+  - name: tune_aero
+    sprite: {fileID: 21300000, guid: 1cc2316785e914b11ae6ad53f833dfbc, type: 3}
+  - name: tune_angle_kit
+    sprite: {fileID: 21300000, guid: 2d0ade00bccbe4436bd9b3767c3db60f, type: 3}
+  - name: tune_brakes
+    sprite: {fileID: 21300000, guid: ac8be01ad00ea4f76a1cbbe3ccfc6d56, type: 3}
+  - name: tune_differential
+    sprite: {fileID: 21300000, guid: 782b6330a00af434990837589eaf08a0, type: 3}
+  - name: tune_engine
+    sprite: {fileID: 21300000, guid: b92675aa70311444786f6fb68ba3644f, type: 3}
+  - name: tune_exhaust
+    sprite: {fileID: 21300000, guid: 033a8befdcd084dcab18d9c860110eec, type: 3}
+  - name: tune_gears
+    sprite: {fileID: 21300000, guid: 67d0ccc82967347a8a19bbecd77a6daa, type: 3}
+  - name: tune_stabilizers
+    sprite: {fileID: 21300000, guid: cc97ed652894943758d7f642c25ace04, type: 3}
+  - name: tune_suspension
+    sprite: {fileID: 21300000, guid: 89d0742ebdd48492d9c1dadcb83676e2, type: 3}
+  - name: tune_tires
+    sprite: {fileID: 21300000, guid: 36667c7106aad4046a5306300daab19b, type: 3}
+  - name: tune_turbo
+    sprite: {fileID: 21300000, guid: 4a0acf82412484e038dede0a08d4c081, type: 3}
+  - name: tune_weight
+    sprite: {fileID: 21300000, guid: 60200e1dcbeea4a4cbe6c81d4a7aaefd, type: 3}
+  - name: tuning_icons
+    sprite: {fileID: 21300000, guid: e4c7263466ef14d85a3bb44b44aa2740, type: 3}
+  - name: wordmark_kana
+    sprite: {fileID: 21300000, guid: 7c1d8b9708bf64a2d8c417928c80d12e, type: 3}

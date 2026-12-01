@@ -1,0 +1,748 @@
+{
+ "font_8": {
+  "file": "font_8.png",
+  "size": [
+   128,
+   56
+  ],
+  "cell": [
+   8,
+   8
+  ],
+  "columns": 16,
+  "rows": 7
+ },
+ "font_16": {
+  "file": "font_16.png",
+  "size": [
+   128,
+   112
+  ],
+  "cell": [
+   8,
+   16
+  ],
+  "columns": 16,
+  "rows": 7
+ },
+ "panel_dark": {
+  "file": "panel_dark.png",
+  "size": [
+   24,
+   24
+  ],
+  "nineSlice": {
+   "left": 8,
+   "right": 8,
+   "top": 8,
+   "bottom": 8
+  },
+  "note": "9-slice 8px corners"
+ },
+ "panel_warm": {
+  "file": "panel_warm.png",
+  "size": [
+   24,
+   24
+  ],
+  "nineSlice": {
+   "left": 8,
+   "right": 8,
+   "top": 8,
+   "bottom": 8
+  },
+  "note": "9-slice 8px corners"
+ },
+ "panel_light": {
+  "file": "panel_light.png",
+  "size": [
+   24,
+   24
+  ],
+  "nineSlice": {
+   "left": 8,
+   "right": 8,
+   "top": 8,
+   "bottom": 8
+  },
+  "note": "9-slice 8px corners"
+ },
+ "panel_pink": {
+  "file": "panel_pink.png",
+  "size": [
+   24,
+   24
+  ],
+  "nineSlice": {
+   "left": 8,
+   "right": 8,
+   "top": 8,
+   "bottom": 8
+  },
+  "note": "9-slice 8px corners"
+ },
+ "button_normal": {
+  "file": "button_normal.png",
+  "size": [
+   32,
+   16
+  ],
+  "nineSlice": {
+   "left": 5,
+   "right": 5,
+   "top": 5,
+   "bottom": 5
+  }
+ },
+ "button_hover": {
+  "file": "button_hover.png",
+  "size": [
+   32,
+   16
+  ],
+  "nineSlice": {
+   "left": 5,
+   "right": 5,
+   "top": 5,
+   "bottom": 5
+  }
+ },
+ "button_pressed": {
+  "file": "button_pressed.png",
+  "size": [
+   32,
+   16
+  ],
+  "nineSlice": {
+   "left": 5,
+   "right": 5,
+   "top": 5,
+   "bottom": 5
+  }
+ },
+ "button_disabled": {
+  "file": "button_disabled.png",
+  "size": [
+   32,
+   16
+  ],
+  "nineSlice": {
+   "left": 5,
+   "right": 5,
+   "top": 5,
+   "bottom": 5
+  }
+ },
+ "button_primary_normal": {
+  "file": "button_primary_normal.png",
+  "size": [
+   32,
+   16
+  ],
+  "nineSlice": {
+   "left": 5,
+   "right": 5,
+   "top": 5,
+   "bottom": 5
+  }
+ },
+ "button_primary_hover": {
+  "file": "button_primary_hover.png",
+  "size": [
+   32,
+   16
+  ],
+  "nineSlice": {
+   "left": 5,
+   "right": 5,
+   "top": 5,
+   "bottom": 5
+  }
+ },
+ "button_primary_pressed": {
+  "file": "button_primary_pressed.png",
+  "size": [
+   32,
+   16
+  ],
+  "nineSlice": {
+   "left": 5,
+   "right": 5,
+   "top": 5,
+   "bottom": 5
+  }
+ },
+ "button_primary_disabled": {
+  "file": "button_primary_disabled.png",
+  "size": [
+   32,
+   16
+  ],
+  "nineSlice": {
+   "left": 5,
+   "right": 5,
+   "top": 5,
+   "bottom": 5
+  }
+ },
+ "focus_frame": {
+  "file": "focus_frame.png",
+  "size": [
+   16,
+   16
+  ],
+  "nineSlice": {
+   "left": 3,
+   "right": 3,
+   "top": 3,
+   "bottom": 3
+  },
+  "note": "blink 2 Hz in code"
+ },
+ "cursor_arrow": {
+  "file": "cursor_arrow.png",
+  "size": [
+   8,
+   8
+  ]
+ },
+ "bar_frame": {
+  "file": "bar_frame.png",
+  "size": [
+   16,
+   8
+  ],
+  "nineSlice": {
+   "left": 3,
+   "right": 3,
+   "top": 3,
+   "bottom": 3
+  }
+ },
+ "nametag": {
+  "file": "nametag.png",
+  "size": [
+   24,
+   16
+  ],
+  "nineSlice": {
+   "left": 6,
+   "right": 6,
+   "top": 6,
+   "bottom": 6
+  }
+ },
+ "revbar_back": {
+  "file": "revbar_back.png",
+  "size": [
+   80,
+   4
+  ],
+  "segments": 20,
+  "note": "same size as revbar_fill; crop revbar_fill by fill amount (segments of 4 px)"
+ },
+ "revbar_fill": {
+  "file": "revbar_fill.png",
+  "size": [
+   80,
+   4
+  ]
+ },
+ "revbar_fill_redline": {
+  "file": "revbar_fill_redline.png",
+  "size": [
+   80,
+   4
+  ]
+ },
+ "speedo_dial": {
+  "file": "speedo_dial.png",
+  "size": [
+   96,
+   96
+  ],
+  "note": "ticks every 20; sweep -225..+45 deg (270 deg) clockwise from lower-left; 0..200 mapping is up to code"
+ },
+ "speedo_needle": {
+  "file": "speedo_needle.png",
+  "size": [
+   96,
+   96
+  ],
+  "pivot": [
+   48,
+   48
+  ],
+  "note": "points UP at angle 0; rotate around centre"
+ },
+ "angle_arc": {
+  "file": "angle_arc.png",
+  "size": [
+   48,
+   24
+  ],
+  "note": "half-circle gauge 0..180 deg tick marks; zero angle at left/right extremes - rotate a needle sprite in code"
+ },
+ "angle_needle": {
+  "file": "angle_needle.png",
+  "size": [
+   24,
+   24
+  ],
+  "pivot": [
+   12,
+   12
+  ]
+ },
+ "combo_bar_back": {
+  "file": "combo_bar_back.png",
+  "size": [
+   96,
+   3
+  ]
+ },
+ "combo_bar_fill": {
+  "file": "combo_bar_fill.png",
+  "size": [
+   96,
+   3
+  ]
+ },
+ "minimap_frame": {
+  "file": "minimap_frame.png",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "medal_bronze_32": {
+  "file": "medal_bronze_32.png",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "medal_bronze_12": {
+  "file": "medal_bronze_12.png",
+  "size": [
+   12,
+   12
+  ]
+ },
+ "medal_silver_32": {
+  "file": "medal_silver_32.png",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "medal_silver_12": {
+  "file": "medal_silver_12.png",
+  "size": [
+   12,
+   12
+  ]
+ },
+ "medal_gold_32": {
+  "file": "medal_gold_32.png",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "medal_gold_12": {
+  "file": "medal_gold_12.png",
+  "size": [
+   12,
+   12
+  ]
+ },
+ "medal_none_32": {
+  "file": "medal_none_32.png",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "medal_none_12": {
+  "file": "medal_none_12.png",
+  "size": [
+   12,
+   12
+  ]
+ },
+ "tuning_icons": {
+  "file": "tuning_icons.png",
+  "size": [
+   96,
+   32
+  ],
+  "cell": [
+   16,
+   16
+  ],
+  "columns": 6,
+  "order": [
+   "engine",
+   "turbo",
+   "exhaust",
+   "gears",
+   "suspension",
+   "stabilizers",
+   "tires",
+   "brakes",
+   "weight",
+   "aero",
+   "differential",
+   "angle_kit"
+  ]
+ },
+ "tune_engine": {
+  "file": "tune_engine.png",
+  "size": [
+   16,
+   16
+  ]
+ },
+ "tune_turbo": {
+  "file": "tune_turbo.png",
+  "size": [
+   16,
+   16
+  ]
+ },
+ "tune_exhaust": {
+  "file": "tune_exhaust.png",
+  "size": [
+   16,
+   16
+  ]
+ },
+ "tune_gears": {
+  "file": "tune_gears.png",
+  "size": [
+   16,
+   16
+  ]
+ },
+ "tune_suspension": {
+  "file": "tune_suspension.png",
+  "size": [
+   16,
+   16
+  ]
+ },
+ "tune_stabilizers": {
+  "file": "tune_stabilizers.png",
+  "size": [
+   16,
+   16
+  ]
+ },
+ "tune_tires": {
+  "file": "tune_tires.png",
+  "size": [
+   16,
+   16
+  ]
+ },
+ "tune_brakes": {
+  "file": "tune_brakes.png",
+  "size": [
+   16,
+   16
+  ]
+ },
+ "tune_weight": {
+  "file": "tune_weight.png",
+  "size": [
+   16,
+   16
+  ]
+ },
+ "tune_aero": {
+  "file": "tune_aero.png",
+  "size": [
+   16,
+   16
+  ]
+ },
+ "tune_differential": {
+  "file": "tune_differential.png",
+  "size": [
+   16,
+   16
+  ]
+ },
+ "tune_angle_kit": {
+  "file": "tune_angle_kit.png",
+  "size": [
+   16,
+   16
+  ]
+ },
+ "icons_8": {
+  "file": "icons_8.png",
+  "size": [
+   48,
+   16
+  ],
+  "cell": [
+   8,
+   8
+  ],
+  "columns": 6,
+  "order": [
+   "yen",
+   "rep",
+   "lock",
+   "left",
+   "right",
+   "up",
+   "down",
+   "check",
+   "cross",
+   "star",
+   "clock",
+   "flag"
+  ]
+ },
+ "icon_lap": {
+  "file": "icon_lap.png",
+  "size": [
+   64,
+   12
+  ],
+  "frames": 2,
+  "cell": [
+   32,
+   12
+  ],
+  "note": "2-frame blink, 2 Hz"
+ },
+ "icon_pos": {
+  "file": "icon_pos.png",
+  "size": [
+   64,
+   12
+  ],
+  "frames": 2,
+  "cell": [
+   32,
+   12
+  ],
+  "note": "2-frame blink, 2 Hz"
+ },
+ "icon_new": {
+  "file": "icon_new.png",
+  "size": [
+   64,
+   12
+  ],
+  "frames": 2,
+  "cell": [
+   32,
+   12
+  ],
+  "note": "2-frame blink, 2 Hz"
+ },
+ "logo": {
+  "file": "logo.png",
+  "size": [
+   280,
+   50
+  ],
+  "note": "game logo 280x50: pixel TOUGE DRIFT NIHON + kanji toge + katakana"
+ },
+ "sign_toge_24": {
+  "file": "sign_toge_24.png",
+  "size": [
+   48,
+   24
+  ],
+  "frames": 2,
+  "cell": [
+   24,
+   24
+  ]
+ },
+ "wordmark_kana": {
+  "file": "wordmark_kana.png",
+  "size": [
+   66,
+   13
+  ]
+ },
+ "bg_title_fuji": {
+  "file": "bg_title_fuji.png",
+  "size": [
+   480,
+   270
+  ],
+  "note": "480x270 title/menu background: Fuji at sunset + torii + sakura"
+ },
+ "bg_sakura": {
+  "file": "bg_sakura.png",
+  "size": [
+   480,
+   270
+  ],
+  "note": "480x270 sakura menu background (garage / dialogue)"
+ },
+ "bg_neon_city": {
+  "file": "bg_neon_city.png",
+  "size": [
+   480,
+   270
+  ],
+  "note": "480x270 neon city night (garage / loading)"
+ },
+ "fuji_sprite": {
+  "file": "fuji_sprite.png",
+  "size": [
+   200,
+   60
+  ],
+  "note": "200x60 Fuji sprite on transparent"
+ },
+ "portrait_ren_48": {
+  "file": "portrait_ren_48.png",
+  "size": [
+   48,
+   48
+  ]
+ },
+ "portrait_ren_24": {
+  "file": "portrait_ren_24.png",
+  "size": [
+   24,
+   24
+  ]
+ },
+ "portrait_kenji_48": {
+  "file": "portrait_kenji_48.png",
+  "size": [
+   48,
+   48
+  ]
+ },
+ "portrait_kenji_24": {
+  "file": "portrait_kenji_24.png",
+  "size": [
+   24,
+   24
+  ]
+ },
+ "portrait_aiko_48": {
+  "file": "portrait_aiko_48.png",
+  "size": [
+   48,
+   48
+  ]
+ },
+ "portrait_aiko_24": {
+  "file": "portrait_aiko_24.png",
+  "size": [
+   24,
+   24
+  ]
+ },
+ "portrait_ryu_48": {
+  "file": "portrait_ryu_48.png",
+  "size": [
+   48,
+   48
+  ]
+ },
+ "portrait_ryu_24": {
+  "file": "portrait_ryu_24.png",
+  "size": [
+   24,
+   24
+  ]
+ },
+ "portrait_goro_48": {
+  "file": "portrait_goro_48.png",
+  "size": [
+   48,
+   48
+  ]
+ },
+ "portrait_goro_24": {
+  "file": "portrait_goro_24.png",
+  "size": [
+   24,
+   24
+  ]
+ },
+ "portrait_shiro_48": {
+  "file": "portrait_shiro_48.png",
+  "size": [
+   48,
+   48
+  ]
+ },
+ "portrait_shiro_24": {
+  "file": "portrait_shiro_24.png",
+  "size": [
+   24,
+   24
+  ]
+ },
+ "portrait_oki_48": {
+  "file": "portrait_oki_48.png",
+  "size": [
+   48,
+   48
+  ]
+ },
+ "portrait_oki_24": {
+  "file": "portrait_oki_24.png",
+  "size": [
+   24,
+   24
+  ]
+ },
+ "portrait_mika_48": {
+  "file": "portrait_mika_48.png",
+  "size": [
+   48,
+   48
+  ]
+ },
+ "portrait_mika_24": {
+  "file": "portrait_mika_24.png",
+  "size": [
+   24,
+   24
+  ]
+ },
+ "portrait_yuna_48": {
+  "file": "portrait_yuna_48.png",
+  "size": [
+   48,
+   48
+  ]
+ },
+ "portrait_yuna_24": {
+  "file": "portrait_yuna_24.png",
+  "size": [
+   24,
+   24
+  ]
+ },
+ "portrait_kaito_48": {
+  "file": "portrait_kaito_48.png",
+  "size": [
+   48,
+   48
+  ]
+ },
+ "portrait_kaito_24": {
+  "file": "portrait_kaito_24.png",
+  "size": [
+   24,
+   24
+  ]
+ }
+}

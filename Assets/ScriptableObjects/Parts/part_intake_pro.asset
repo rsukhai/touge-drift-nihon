@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95a9d263c0ec948f39ae3f4804c54d7d, type: 3}
+  m_Name: part_intake_pro
+  m_EditorClassIdentifier: TougeDrift.Game::TougeDrift.Data.TuningPartSO
+  id: part_intake_pro
+  category: 1
+  group: 0
+  tier: 3
+  displayName: "\u041F\u0440\u043E \u0432\u043F\u0443\u0441\u043A"
+  description: "\u0420\u0456\u0432\u0435\u043D\u044C 3: \u0432\u043F\u0443\u0441\u043A (gdd/tuning_parts_table.md)."
+  priceFrac: 0.07
+  requiresRep: 250
+  requiresFlag: ryu_defeated
+  exclusiveGroup: 
+  mods:
+    powerMul: 1.06
+    torqueMul: 1.08
+    massDelta: 0.004
+    gripFrontMul: 1
+    gripRearMul: 1
+    springMul: 1
+    damperMul: 1
+    rideHeightDelta: 0
+    diffLockMul: 1
+    maxSteerAngleDelta: 0
+    downforceMul: 1
+    brakeMul: 1
+    gearRatioMul: 1
+    driftSustainAdd: 0
+    snapRiskAdd: 0.02
+    maxDriftAngleAdd: 0
+    roughGripMul: 1
+    turboSpoolLagMul: 1.15

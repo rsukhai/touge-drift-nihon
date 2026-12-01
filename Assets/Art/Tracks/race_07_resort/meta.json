@@ -1,0 +1,569 @@
+{
+ "id": "race_07_resort",
+ "theme": "circuit_day",
+ "timeOfDay": "day",
+ "pxPerMeter": 6.0,
+ "ppu": 16,
+ "unitsPerMeter": 0.375,
+ "chunkPx": 512,
+ "chunkMeters": 85.333,
+ "origin": {
+  "x": -1024.0,
+  "y": -170.667
+ },
+ "chunksX": 13,
+ "chunksY": 8,
+ "bounds": {
+  "minX": -1024.0,
+  "minY": -170.667,
+  "maxX": 85.333,
+  "maxY": 512.0
+ },
+ "backgroundColor": "#74747e",
+ "layout": "chunk_{X}_{Y}.png (ground+road+props_low, opaque) and chunk_{X}_{Y}_over.png (props_high+overhead, transparent; only if listed). (X,Y) chunk coords; PNG row 0 = north edge; world rect of chunk = [origin.x+X*chunkMeters, +chunkMeters) x [origin.y+Y*chunkMeters, +chunkMeters).",
+ "chunks": [
+  {
+   "x": 0,
+   "y": 0,
+   "file": "chunk_0_0.png"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "file": "chunk_0_1.png"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "file": "chunk_0_2.png"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "file": "chunk_0_3.png"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "file": "chunk_0_4.png"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "file": "chunk_0_5.png"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "file": "chunk_0_6.png"
+  },
+  {
+   "x": 0,
+   "y": 7,
+   "file": "chunk_0_7.png"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "file": "chunk_1_0.png"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "file": "chunk_1_1.png"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "file": "chunk_1_2.png"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "file": "chunk_1_3.png"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "file": "chunk_1_4.png"
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "file": "chunk_1_5.png",
+   "over": "chunk_1_5_over.png"
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "file": "chunk_1_6.png",
+   "over": "chunk_1_6_over.png"
+  },
+  {
+   "x": 1,
+   "y": 7,
+   "file": "chunk_1_7.png"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "file": "chunk_2_0.png"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "file": "chunk_2_1.png"
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "file": "chunk_2_2.png"
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "file": "chunk_2_3.png"
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "file": "chunk_2_4.png"
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "file": "chunk_2_5.png",
+   "over": "chunk_2_5_over.png"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "file": "chunk_2_6.png",
+   "over": "chunk_2_6_over.png"
+  },
+  {
+   "x": 2,
+   "y": 7,
+   "file": "chunk_2_7.png"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "file": "chunk_3_0.png"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "file": "chunk_3_1.png"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "file": "chunk_3_2.png"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "file": "chunk_3_3.png"
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "file": "chunk_3_4.png"
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "file": "chunk_3_5.png",
+   "over": "chunk_3_5_over.png"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "file": "chunk_3_6.png",
+   "over": "chunk_3_6_over.png"
+  },
+  {
+   "x": 3,
+   "y": 7,
+   "file": "chunk_3_7.png"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "file": "chunk_4_0.png"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "file": "chunk_4_1.png"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "file": "chunk_4_2.png"
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "file": "chunk_4_3.png"
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "file": "chunk_4_4.png",
+   "over": "chunk_4_4_over.png"
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "file": "chunk_4_5.png",
+   "over": "chunk_4_5_over.png"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "file": "chunk_4_6.png"
+  },
+  {
+   "x": 4,
+   "y": 7,
+   "file": "chunk_4_7.png"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "file": "chunk_5_0.png"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "file": "chunk_5_1.png"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "file": "chunk_5_2.png"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "file": "chunk_5_3.png",
+   "over": "chunk_5_3_over.png"
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "file": "chunk_5_4.png",
+   "over": "chunk_5_4_over.png"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "file": "chunk_5_5.png"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "file": "chunk_5_6.png"
+  },
+  {
+   "x": 5,
+   "y": 7,
+   "file": "chunk_5_7.png"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "file": "chunk_6_0.png"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "file": "chunk_6_1.png"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "file": "chunk_6_2.png"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "file": "chunk_6_3.png"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "file": "chunk_6_4.png"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "file": "chunk_6_5.png"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "file": "chunk_6_6.png"
+  },
+  {
+   "x": 6,
+   "y": 7,
+   "file": "chunk_6_7.png"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "file": "chunk_7_0.png"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "file": "chunk_7_1.png"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "file": "chunk_7_2.png"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "file": "chunk_7_3.png"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "file": "chunk_7_4.png"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "file": "chunk_7_5.png"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "file": "chunk_7_6.png"
+  },
+  {
+   "x": 7,
+   "y": 7,
+   "file": "chunk_7_7.png"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "file": "chunk_8_0.png"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "file": "chunk_8_1.png"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "file": "chunk_8_2.png"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "file": "chunk_8_3.png"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "file": "chunk_8_4.png"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "file": "chunk_8_5.png"
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "file": "chunk_8_6.png"
+  },
+  {
+   "x": 8,
+   "y": 7,
+   "file": "chunk_8_7.png"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "file": "chunk_9_0.png"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "file": "chunk_9_1.png"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "file": "chunk_9_2.png"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "file": "chunk_9_3.png"
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "file": "chunk_9_4.png"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "file": "chunk_9_5.png"
+  },
+  {
+   "x": 9,
+   "y": 6,
+   "file": "chunk_9_6.png"
+  },
+  {
+   "x": 9,
+   "y": 7,
+   "file": "chunk_9_7.png"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "file": "chunk_10_0.png"
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "file": "chunk_10_1.png"
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "file": "chunk_10_2.png"
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "file": "chunk_10_3.png"
+  },
+  {
+   "x": 10,
+   "y": 4,
+   "file": "chunk_10_4.png"
+  },
+  {
+   "x": 10,
+   "y": 5,
+   "file": "chunk_10_5.png"
+  },
+  {
+   "x": 10,
+   "y": 6,
+   "file": "chunk_10_6.png"
+  },
+  {
+   "x": 10,
+   "y": 7,
+   "file": "chunk_10_7.png"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "file": "chunk_11_0.png"
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "file": "chunk_11_1.png"
+  },
+  {
+   "x": 11,
+   "y": 2,
+   "file": "chunk_11_2.png"
+  },
+  {
+   "x": 11,
+   "y": 3,
+   "file": "chunk_11_3.png"
+  },
+  {
+   "x": 11,
+   "y": 4,
+   "file": "chunk_11_4.png"
+  },
+  {
+   "x": 11,
+   "y": 5,
+   "file": "chunk_11_5.png"
+  },
+  {
+   "x": 11,
+   "y": 6,
+   "file": "chunk_11_6.png"
+  },
+  {
+   "x": 11,
+   "y": 7,
+   "file": "chunk_11_7.png"
+  },
+  {
+   "x": 12,
+   "y": 0,
+   "file": "chunk_12_0.png"
+  },
+  {
+   "x": 12,
+   "y": 1,
+   "file": "chunk_12_1.png"
+  },
+  {
+   "x": 12,
+   "y": 2,
+   "file": "chunk_12_2.png",
+   "over": "chunk_12_2_over.png"
+  },
+  {
+   "x": 12,
+   "y": 3,
+   "file": "chunk_12_3.png"
+  },
+  {
+   "x": 12,
+   "y": 4,
+   "file": "chunk_12_4.png"
+  },
+  {
+   "x": 12,
+   "y": 5,
+   "file": "chunk_12_5.png"
+  },
+  {
+   "x": 12,
+   "y": 6,
+   "file": "chunk_12_6.png"
+  },
+  {
+   "x": 12,
+   "y": 7,
+   "file": "chunk_12_7.png"
+  }
+ ],
+ "skippedProps": {
+  "container_green:overlap": 4,
+  "container_red:overlap": 2,
+  "sakura_tree:overlap": 1,
+  "warehouse:overlap": 1,
+  "crane:overlap": 1,
+  "crowd_flags:overlap": 2
+ },
+ "placedProps": 416,
+ "visualDecorProps": 217,
+ "seed": 60799,
+ "animatedProps": []
+}

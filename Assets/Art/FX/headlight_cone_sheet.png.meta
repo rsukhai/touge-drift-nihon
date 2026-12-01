@@ -1,0 +1,1232 @@
+fileFormatVersion: 2
+guid: 213846be185f14ddf8cbb192ea3a59d6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4117823517522985700
+    second: headlight_cone_sheet_0
+  - first:
+      213: -9186963191235461938
+    second: headlight_cone_sheet_1
+  - first:
+      213: -3058540799907730619
+    second: headlight_cone_sheet_2
+  - first:
+      213: -6411693008182426791
+    second: headlight_cone_sheet_3
+  - first:
+      213: -1783777845276730820
+    second: headlight_cone_sheet_4
+  - first:
+      213: 8681449621945603118
+    second: headlight_cone_sheet_5
+  - first:
+      213: 8574010048000667308
+    second: headlight_cone_sheet_6
+  - first:
+      213: 2304512265004850116
+    second: headlight_cone_sheet_7
+  - first:
+      213: 7055361359736109654
+    second: headlight_cone_sheet_8
+  - first:
+      213: 6692635048075859395
+    second: headlight_cone_sheet_9
+  - first:
+      213: -1526445393759180825
+    second: headlight_cone_sheet_10
+  - first:
+      213: -8751271649650611991
+    second: headlight_cone_sheet_11
+  - first:
+      213: -800086729888419388
+    second: headlight_cone_sheet_12
+  - first:
+      213: -5004774686867272608
+    second: headlight_cone_sheet_13
+  - first:
+      213: 5209093981647897160
+    second: headlight_cone_sheet_14
+  - first:
+      213: 8191745914843313542
+    second: headlight_cone_sheet_15
+  - first:
+      213: 3149170890618946642
+    second: headlight_cone_sheet_16
+  - first:
+      213: 2157052409806722598
+    second: headlight_cone_sheet_17
+  - first:
+      213: -2416504749607973442
+    second: headlight_cone_sheet_18
+  - first:
+      213: -438972042726419476
+    second: headlight_cone_sheet_19
+  - first:
+      213: -525207389368767916
+    second: headlight_cone_sheet_20
+  - first:
+      213: 8693995250673272900
+    second: headlight_cone_sheet_21
+  - first:
+      213: -5064236893483129611
+    second: headlight_cone_sheet_22
+  - first:
+      213: 2428012672653650504
+    second: headlight_cone_sheet_23
+  - first:
+      213: 3991451204547830186
+    second: headlight_cone_sheet_24
+  - first:
+      213: 6099647755242807648
+    second: headlight_cone_sheet_25
+  - first:
+      213: 3876883606142488578
+    second: headlight_cone_sheet_26
+  - first:
+      213: 7112035105317167427
+    second: headlight_cone_sheet_27
+  - first:
+      213: 1662517568969094946
+    second: headlight_cone_sheet_28
+  - first:
+      213: 6678967842252095173
+    second: headlight_cone_sheet_29
+  - first:
+      213: -7855587421185041491
+    second: headlight_cone_sheet_30
+  - first:
+      213: 4268961921407741049
+    second: headlight_cone_sheet_31
+  - first:
+      213: 1124654754547427955
+    second: headlight_cone_sheet_32
+  - first:
+      213: -2909828548661820181
+    second: headlight_cone_sheet_33
+  - first:
+      213: 745359366778131281
+    second: headlight_cone_sheet_34
+  - first:
+      213: -3039923095644785111
+    second: headlight_cone_sheet_35
+  - first:
+      213: -8778680653766542219
+    second: headlight_cone_sheet_36
+  - first:
+      213: 7628659681134546197
+    second: headlight_cone_sheet_37
+  - first:
+      213: -5748138691482495107
+    second: headlight_cone_sheet_38
+  - first:
+      213: 2596984103766197953
+    second: headlight_cone_sheet_39
+  - first:
+      213: -3246479987891941509
+    second: headlight_cone_sheet_40
+  - first:
+      213: 934802111006509208
+    second: headlight_cone_sheet_41
+  - first:
+      213: -3545726310204612295
+    second: headlight_cone_sheet_42
+  - first:
+      213: -6518789086671109864
+    second: headlight_cone_sheet_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: headlight_cone_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 460
+        width: 49
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1dfa46f35d8ad6c0800000000000000
+      internalID: -4117823517522985700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 459
+        width: 49
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc32d5f6a9518080800000000000000
+      internalID: -9186963191235461938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 457
+        width: 46
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54be57ae851ed85d0800000000000000
+      internalID: -3058540799907730619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 456
+        width: 52
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9534e6efd271507a0800000000000000
+      internalID: -6411693008182426791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 503
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a9116208fbe37e0800000000000000
+      internalID: -1783777845276730820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 453
+        width: 56
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2454835f64ba7870800000000000000
+      internalID: 8681449621945603118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 502
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caea5bb26b00df670800000000000000
+      internalID: 8574010048000667308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 490
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb1528f1b54bff10800000000000000
+      internalID: 2304512265004850116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 451
+        width: 57
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a761996cda9e160800000000000000
+      internalID: 7055361359736109654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 448
+        width: 55
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c514ebfd1401ec50800000000000000
+      internalID: 6692635048075859395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 436
+        width: 53
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7e3f7700af0dae0800000000000000
+      internalID: -1526445393759180825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 296
+        width: 53
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8e0a50dcc3d8680800000000000000
+      internalID: -8751271649650611991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 284
+        width: 54
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c13f73bb5585e4f0800000000000000
+      internalID: -800086729888419388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 274
+        width: 56
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06cc86050f77b8ab0800000000000000
+      internalID: -5004774686867272608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 265
+        width: 57
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8428fb9906b6a4840800000000000000
+      internalID: 5209093981647897160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 296
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6853e70028deea170800000000000000
+      internalID: 8191745914843313542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 258
+        width: 52
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254c7507d3a14bb20800000000000000
+      internalID: 3149170890618946642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 255
+        width: 46
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6261e68fcb36fed10800000000000000
+      internalID: 2157052409806722598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 255
+        width: 47
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd8291cbb9d67ed0800000000000000
+      internalID: -2416504749607973442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 255
+        width: 49
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce3d6feb04578e9f0800000000000000
+      internalID: -438972042726419476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 287
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45aa34b79a616b8f0800000000000000
+      internalID: -525207389368767916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 276
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44840532e9647a870800000000000000
+      internalID: 8693995250673272900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_22
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 127
+        width: 49
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f4a289706738b9b0800000000000000
+      internalID: -5064236893483129611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_23
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 127
+        width: 49
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84aeaaf59a802b120800000000000000
+      internalID: 2428012672653650504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_24
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 127
+        width: 46
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa1e06119bb746730800000000000000
+      internalID: 3991451204547830186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_25
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 129
+        width: 52
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 061a14ae05d46a450800000000000000
+      internalID: 6099647755242807648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_26
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 135
+        width: 56
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20098a369157dc530800000000000000
+      internalID: 3876883606142488578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_27
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 143
+        width: 57
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 341a9824f3603b260800000000000000
+      internalID: 7112035105317167427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_28
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 145
+        width: 55
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227bf3babe2721710800000000000000
+      internalID: 1662517568969094946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_29
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 155
+        width: 54
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce71b7add570bc50800000000000000
+      internalID: 6678967842252095173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_30
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 127
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab1d327cd85bf290800000000000000
+      internalID: -7855587421185041491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_31
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 130
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c6d25ef366e3b30800000000000000
+      internalID: 4268961921407741049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_32
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 136
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ae0c36a839b9f00800000000000000
+      internalID: 1124654754547427955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_33
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 51
+        width: 54
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be4c8b71a563e97d0800000000000000
+      internalID: -2909828548661820181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_34
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 64
+        width: 56
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15312de156c085a00800000000000000
+      internalID: 745359366778131281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_35
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 67
+        width: 57
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 926369bfc0600d5d0800000000000000
+      internalID: -3039923095644785111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_36
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 89
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57cb6a3f47cdb2680800000000000000
+      internalID: -8778680653766542219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_37
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 70
+        width: 52
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d8e56cf817ed960800000000000000
+      internalID: 7628659681134546197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_38
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 97
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77d186a0528a30b0800000000000000
+      internalID: -5748138691482495107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_39
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 72
+        width: 46
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6025078475a0420800000000000000
+      internalID: 2596984103766197953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_40
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 74
+        width: 47
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f494fc6af22f2d0800000000000000
+      internalID: -3246479987891941509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_41
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 75
+        width: 49
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89804d1319519fc00800000000000000
+      internalID: 934802111006509208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 39
+        width: 52
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9316f79f4bc0bcec0800000000000000
+      internalID: -3545726310204612295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: headlight_cone_sheet_43
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 79
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 811864b1ddb9885a0800000000000000
+      internalID: -6518789086671109864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

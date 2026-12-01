@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d6e311733dad413e821f67bb2b73b63, type: 3}
+  m_Name: FxAssets
+  m_EditorClassIdentifier: TougeDrift.Game::TougeDrift.FX.FxAssets
+  smoke:
+  - {fileID: -312851758404503278, guid: 7ab80a177a42d4ea0a53bf703855dd1e, type: 3}
+  - {fileID: -3879020510906065258, guid: 7ab80a177a42d4ea0a53bf703855dd1e, type: 3}
+  - {fileID: 1560610860251358898, guid: 7ab80a177a42d4ea0a53bf703855dd1e, type: 3}
+  - {fileID: 4721315357786369775, guid: 7ab80a177a42d4ea0a53bf703855dd1e, type: 3}
+  - {fileID: 247377892015722502, guid: 7ab80a177a42d4ea0a53bf703855dd1e, type: 3}
+  - {fileID: -4866996530231342922, guid: 7ab80a177a42d4ea0a53bf703855dd1e, type: 3}
+  - {fileID: -4667775041735118658, guid: 7ab80a177a42d4ea0a53bf703855dd1e, type: 3}
+  - {fileID: 4325255196552430503, guid: 7ab80a177a42d4ea0a53bf703855dd1e, type: 3}
+  dust:
+  - {fileID: 2083464137226736078, guid: 2ee159d438f1341bcafceb6fe58dba97, type: 3}
+  - {fileID: -1179375697025872149, guid: 2ee159d438f1341bcafceb6fe58dba97, type: 3}
+  - {fileID: -7633929296116741685, guid: 2ee159d438f1341bcafceb6fe58dba97, type: 3}
+  - {fileID: 598630518737976532, guid: 2ee159d438f1341bcafceb6fe58dba97, type: 3}
+  - {fileID: 8956437064383909005, guid: 2ee159d438f1341bcafceb6fe58dba97, type: 3}
+  - {fileID: 6807064846520035730, guid: 2ee159d438f1341bcafceb6fe58dba97, type: 3}
+  sparks:
+  - {fileID: -3414685646930808390, guid: 5272be89e75e343f3b62d726aefebb26, type: 3}
+  - {fileID: -2175977229370253631, guid: 5272be89e75e343f3b62d726aefebb26, type: 3}
+  - {fileID: 6071348644026256547, guid: 5272be89e75e343f3b62d726aefebb26, type: 3}
+  - {fileID: -6651666008571180006, guid: 5272be89e75e343f3b62d726aefebb26, type: 3}
+  - {fileID: -2699882869271498167, guid: 5272be89e75e343f3b62d726aefebb26, type: 3}
+  - {fileID: -713243664759220773, guid: 5272be89e75e343f3b62d726aefebb26, type: 3}
+  rain:
+  - {fileID: -6830152201372448578, guid: 44dec8c5644b349e1a956bd5ec9cde14, type: 3}
+  - {fileID: 1930509181563307035, guid: 44dec8c5644b349e1a956bd5ec9cde14, type: 3}
+  - {fileID: 6392598546916008928, guid: 44dec8c5644b349e1a956bd5ec9cde14, type: 3}
+  - {fileID: -956267069197601943, guid: 44dec8c5644b349e1a956bd5ec9cde14, type: 3}
+  - {fileID: 5125793485215207500, guid: 44dec8c5644b349e1a956bd5ec9cde14, type: 3}
+  - {fileID: 4670218420249728603, guid: 44dec8c5644b349e1a956bd5ec9cde14, type: 3}
+  - {fileID: 9204445642030154635, guid: 44dec8c5644b349e1a956bd5ec9cde14, type: 3}
+  - {fileID: 4751956827903786785, guid: 44dec8c5644b349e1a956bd5ec9cde14, type: 3}
+  splash:
+  - {fileID: 3893646742570179221, guid: 0f8385670058e4c0b83963c82fe24df6, type: 3}
+  - {fileID: -805690867965974408, guid: 0f8385670058e4c0b83963c82fe24df6, type: 3}
+  - {fileID: -367824598983273593, guid: 0f8385670058e4c0b83963c82fe24df6, type: 3}
+  - {fileID: -3743613002214451917, guid: 0f8385670058e4c0b83963c82fe24df6, type: 3}
+  petals:
+  - {fileID: 8031241958601281349, guid: 740b9af30c8c14647b63f8022acc19cb, type: 3}
+  - {fileID: 4279990212392310870, guid: 740b9af30c8c14647b63f8022acc19cb, type: 3}
+  - {fileID: -7209431980491301340, guid: 740b9af30c8c14647b63f8022acc19cb, type: 3}
+  - {fileID: 8329773495702740140, guid: 740b9af30c8c14647b63f8022acc19cb, type: 3}
+  - {fileID: 4870879447488391430, guid: 740b9af30c8c14647b63f8022acc19cb, type: 3}
+  - {fileID: -7005205098798051682, guid: 740b9af30c8c14647b63f8022acc19cb, type: 3}
+  - {fileID: -4670761774175104807, guid: 740b9af30c8c14647b63f8022acc19cb, type: 3}
+  - {fileID: -1794553674790462703, guid: 740b9af30c8c14647b63f8022acc19cb, type: 3}
+  backfire:
+  - {fileID: -8167370549655603015, guid: da9da3b4b701b4387bc860df6ec8205d, type: 3}
+  - {fileID: -2395345439676634554, guid: da9da3b4b701b4387bc860df6ec8205d, type: 3}
+  - {fileID: 3980391276590498772, guid: da9da3b4b701b4387bc860df6ec8205d, type: 3}
+  - {fileID: -7285116002826349568, guid: da9da3b4b701b4387bc860df6ec8205d, type: 3}
+  turboFlash:
+  - {fileID: 729405329362799744, guid: db4fe0527ef8943d4b3a316aea6fe934, type: 3}
+  - {fileID: 673269289732692264, guid: db4fe0527ef8943d4b3a316aea6fe934, type: 3}
+  - {fileID: -4849153672294605876, guid: db4fe0527ef8943d4b3a316aea6fe934, type: 3}
+  - {fileID: 7187242800019432468, guid: db4fe0527ef8943d4b3a316aea6fe934, type: 3}
+  - {fileID: 6172713943543805140, guid: db4fe0527ef8943d4b3a316aea6fe934, type: 3}
+  - {fileID: -8454944901368684715, guid: db4fe0527ef8943d4b3a316aea6fe934, type: 3}
+  skid: {fileID: 21300000, guid: 449f9d509d1604b42944ea1a7475da11, type: 3}
+  brakeGlow: {fileID: 21300000, guid: 28e9bb6275b7549d4b5eb9be0e191299, type: 3}
+  headlightSheet: {fileID: 2800000, guid: 213846be185f14ddf8cbb192ea3a59d6, type: 3}
